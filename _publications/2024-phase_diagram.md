@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 #permalink: /publication/2024-phase_diagram
 # excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
-date: 2024-11-05
+date: 2026-08-19    
 venue: 'Physical Review B 114, 084416 (2026)'
 #slidesurl: 'http://academicpages.github.io/files/slides1.pdf'
 paperurl: 'https://journals.aps.org/prb/abstract/10.1103/h7x2-l1z8'

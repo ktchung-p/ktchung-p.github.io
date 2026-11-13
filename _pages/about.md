@@ -21,7 +21,7 @@ My Research
 My research focuses on frustrated magnetism, lattice gauge theory, generalized symmetries, and their interplay in the descriptions of topological phases of matter such as spin liquids.
 My interests are particularly focused on gauge fields and topology in condensed matter systems, particularly in the context of spin liquids and frustrated quantum magnets, and in the use of higher-form and generalized symmetries in guiding our understanding of such exotic phases of matter.
 I used to run a [journal club on generalized symmetries](https://generalized-symmetries-journal-club.github.io), but it is currently on hiatus. 
-Here's a quick intro to what I work on, check out my [publications page](https://ktchung-p.github.io/publications) for more!
+Here's a quick intro to what I work on, check out my [publications page](https://ktchung-p.github.io/publications) for more.
 You'll note I am a big fan of making nice 3D figures (which I make using Mathematica), you'll find lots more on my publication page and in my papers.
 
 ![depiction of a 1-form and 2-form spin liquid](https://ktchung-p.github.io/images/spin_liquids.png)
