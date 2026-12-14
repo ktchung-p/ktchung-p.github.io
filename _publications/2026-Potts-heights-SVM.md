@@ -2,7 +2,7 @@
 title: "Potts Order Preempts Emergence of 2-Form U(1) Spin Liquidity in Three-Dimensional Spin Vorticity Models"
 authors: 'Michael D. Burke, Mohid U. Farooqi, **Kristian Tyn Kai Chung**, Michel J. P. Gingras'
 collection: publications
-category: manuscripts
+category: preprints
 date: 2026-11-11
 venue: 'arXiv:2611.15845'
 paperurl: 'https://doi.org/10.48550/arXiv.2611.15845'
