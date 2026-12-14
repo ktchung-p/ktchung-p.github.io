@@ -1,0 +1,37 @@
+/* ==========================================================================
+   Site-specific styles (CV tables, news list)
+   ========================================================================== */
+
+/* CV entries: "what | where | when" rows without table chrome */
+table.cv-table {
+  display: table;
+  width: 100%;
+  margin-bottom: 1.5em;
+  border: 0;
+  font-size: $type-size-5;
+
+  td {
+    border: 0;
+    padding: 0.35em 0.75em 0.35em 0;
+    vertical-align: top;
+  }
+
+  td:first-child { font-weight: bold; width: 45%; }
+  td:last-child  { text-align: right; white-space: nowrap; padding-right: 0; }
+
+  thead { display: none; }
+
+  @media (max-width: 600px) {
+    tr { display: block; margin-bottom: 0.75em; }
+    td { display: block; width: auto !important; padding: 0; text-align: left !important; }
+  }
+}
+
+/* Home page news list */
+ul.news-list {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+
+  li { margin-bottom: 0.4em; }
+}
