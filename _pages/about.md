@@ -41,7 +41,11 @@ The figure above illustrates the phase diagram of the Abelian-Higgs model, which
 The right-most panel demonstrates how the same mechanism works for higher-form gauge theories. 
 
 
-Currently I am very interested in non-invertible symmetries and their spontaneous breaking, particularly in a class of $$G$$-qudit toy models. Unfortunately I don't have a great picture for this yet, but I'm sure I'll make one for my next paper!
+Currently I am very interested in non-invertible symmetries and their spontaneous breaking, particularly in a class of $$G$$-qudit toy models generalizing the transverse-field Ising model.
+In [our recent PRL](https://journals.aps.org/prl/abstract/10.1103/ng8b-sdt4) we showed that when a non-invertible Rep($$G$$) symmetry is spontaneously broken, different ground states have inequivalent entanglement patterns, so the broken phase blends local and non-local orders.
+The figure below shows the local order parameter, the entanglement spectrum, and the string order parameter in this phase.
+
+![local order parameter, entanglement spectrum, and string order parameter. Image Credit: Umberto Borla](https://ktchung-p.github.io/images/non-inv-sym-breaking.png)
 
 
 

@@ -4,7 +4,7 @@ collection: talks
 type: "Tutorial"
 #permalink: /talks/2013-03-01-tutorial-1
 venue: "Max Planck Institute for the Physics of Complex Systems"
-date: 2024-12-06
+date: 2024-11-29
 location: "Dresden, Germany"
 ---
 
