@@ -1,5 +1,6 @@
 ---
 title: "2-Form U(1) Spin Liquids: A Classical Model and Quantum Aspects"
+authors: '**Kristian Tyn Kai Chung**, Michel J. P. Gingras'
 collection: publications
 category: manuscripts
 #permalink: /publication/2009-10-01-paper-title-number-1
@@ -7,7 +8,7 @@ category: manuscripts
 date: 2025-02-13
 venue: 'Physical Review B 111, 064417 (2025)'
 #slidesurl: 'http://academicpages.github.io/files/slides1.pdf'
-paperurl: 'https://arxiv.org/abs/2310.17607'
+paperurl: 'https://doi.org/10.1103/PhysRevB.111.064417'
 #citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
 ---
 

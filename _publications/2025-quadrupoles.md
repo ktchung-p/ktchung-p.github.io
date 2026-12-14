@@ -1,5 +1,6 @@
 ---
 title: "Geometrically Frustrated Quadrupoles on the Pyrochlore Lattice and Generalized Spin Liquids"
+authors: '**Kristian Tyn Kai Chung**, Sylvain Petit, Julien Robert, Paul McClarty'
 collection: publications
 category: manuscripts
 date: 2026-09-11

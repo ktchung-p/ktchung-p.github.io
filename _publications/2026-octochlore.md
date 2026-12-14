@@ -1,5 +1,6 @@
 ---
 title: "Fracton Spin Liquid and Exotic Frustrated Phases in Ising-like Octochlore Magnets"
+authors: 'Matthew Stern, Michael D. Burke, Michel J. P. Gingras, Judit Romhányi, **Kristian Tyn Kai Chung**'
 collection: publications
 category: manuscripts
 date: 2026-03-12

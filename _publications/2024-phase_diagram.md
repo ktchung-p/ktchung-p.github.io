@@ -1,5 +1,6 @@
 ---
-title: "Mapping the Phase Diagram of a Frustrated Magnet: Degeneracies, Flat Bands, and Canting Cycles on the Pyrochlore Lattice"
+title: "Mapping the Phase Diagram of a Frustrated Magnet: Flat Bands and Diabolical Locus from Irreducible Representation Collisions on the Pyrochlore Lattice"
+authors: '**Kristian Tyn Kai Chung**'
 collection: publications
 category: manuscripts
 #permalink: /publication/2024-phase_diagram
