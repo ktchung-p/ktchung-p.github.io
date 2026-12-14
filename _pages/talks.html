@@ -11,6 +11,14 @@ author_profile: true
 
 {% endif %}
 
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+{% assign talks_by_year = site.talks | reverse | group_by_exp: "t", "t.date | date: '%Y'" %}
+{% for year in talks_by_year %}
+  <section class="talk-year">
+    <h2 class="talk-year__label">{{ year.name }}</h2>
+    <div class="talk-year__items">
+      {% for post in year.items %}
+        {% include talk-entry.html %}
+      {% endfor %}
+    </div>
+  </section>
 {% endfor %}

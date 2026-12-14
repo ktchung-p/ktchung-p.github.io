@@ -130,3 +130,104 @@ figure.pub__figure {
   .pub__thumb { max-width: 340px; margin-bottom: 0.6em; }
   .pub__body { grid-column: auto; }
 }
+
+/* ==========================================================================
+   Talks list: year timeline
+   ========================================================================== */
+
+section.talk-year {
+  display: grid;
+  grid-template-columns: 4.5em 1fr;
+  gap: 0 1.25em;
+}
+
+h2.talk-year__label {
+  margin: 0;
+  padding-top: 0.8em;
+  font-size: $type-size-4;
+  color: $gray;
+  text-align: right;
+  border: 0;
+}
+
+.talk-year__items {
+  border-left: 2px solid $lighter-gray;
+  padding-left: 1.25em;
+}
+
+article.talk {
+  position: relative;
+  padding: 0.8em 0;
+
+  /* timeline dot */
+  &::before {
+    content: "";
+    position: absolute;
+    left: calc(-1.25em - 6px);
+    top: 1.25em;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid $light-gray;
+  }
+  .pub__links { margin-bottom: 0; }
+}
+
+.talk__type {
+  display: inline-block;
+  margin-right: 0.4em;
+  padding: 0.05em 0.5em;
+  border-radius: 3px;
+  background: $lighter-gray;
+  color: $dark-gray;
+  font-size: $type-size-7;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  vertical-align: 0.1em;
+}
+
+/* One color per talk type: the label is filled, and the timeline dot matches */
+$talk-type-colors: (
+  "invited-talk":     $link-color,
+  "contributed-talk": #7a6a9a,
+  "poster":           #3f8a5a,
+  "tutorial":         #c27c1e,
+  "seminar":          #7a4fa0,
+  "colloquium":       #9c3d54
+);
+
+@each $type, $c in $talk-type-colors {
+  .talk__type--#{$type} { background: $c; color: #fff; }
+  article.talk:has(.talk__type--#{$type})::before { border-color: $c; }
+}
+
+article.talk:has(.talk__type--invited-talk)::before { background: $link-color; }
+
+.talk__award {
+  margin: 0.2em 0 0;
+  font-size: $type-size-6;
+  color: $dark-gray;
+
+  &::before { content: "\2605\00a0"; color: #c9a227; }
+}
+
+/* Colored talk buttons: one color per link type */
+@mixin filled-btn($c) {
+  border-color: $c;
+  background: $c;
+  color: #fff;
+
+  &:hover { background: darken($c, 8%); border-color: darken($c, 8%); color: #fff; }
+}
+
+a.pub__btn--video    { @include filled-btn(#c4302b); }
+a.pub__btn--abstract { @include filled-btn(#2f6f9f); }
+a.pub__btn--poster   { @include filled-btn(#3f8a5a); }
+a.pub__btn--slides   { @include filled-btn(#7a4fa0); }
+
+@media (max-width: 600px) {
+  section.talk-year { grid-template-columns: 1fr; }
+  h2.talk-year__label { text-align: left; padding-top: 0.6em; }
+}

@@ -1,0 +1,10 @@
+{%- comment -%} Link buttons for a talk. Pass talk=post (list) or talk=page (talk page). {%- endcomment -%}
+{%- assign talk = include.talk -%}
+{%- if talk.link or talk.videourl or talk.slidesurl or talk.posterurl -%}
+<p class="pub__links">
+  {%- if talk.link %}<a class="pub__btn pub__btn--abstract" href="{{ talk.link }}"><i class="fas fa-file-alt" aria-hidden="true"></i> Abstract</a>{% endif -%}
+  {%- if talk.videourl %} <a class="pub__btn pub__btn--video" href="{{ talk.videourl }}"><i class="fab fa-youtube" aria-hidden="true"></i> Video</a>{% endif -%}
+  {%- if talk.slidesurl %} <a class="pub__btn pub__btn--slides" href="{{ talk.slidesurl | relative_url }}"><i class="fas fa-desktop" aria-hidden="true"></i> Slides</a>{% endif -%}
+  {%- if talk.posterurl %} <a class="pub__btn pub__btn--poster" href="{{ talk.posterurl | relative_url }}"><i class="fas fa-image" aria-hidden="true"></i> Poster</a>{% endif -%}
+</p>
+{%- endif -%}
