@@ -39,7 +39,8 @@ layout: default
         {% elsif page.venue and page.date %}
           {% if page.authors %}<p class="page__authors">{{ page.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
           {% assign pub_year = page.date | default: "1900-01-01" | date: "%Y" %}
-          <p>{% if page.venue contains 'arXiv' %}Preprint, {% else %}Published in {% endif %}<i>{{ page.venue }}</i>{% unless page.venue contains pub_year %}, {{ pub_year }}{% endunless %}</p>
+          <p class="pub__venue"><i>{{ page.venue }}</i>{% unless page.venue contains pub_year %} ({{ pub_year }}){% endunless %}</p>
+          {% if page.collection == 'publications' %}{% include publication-links.html pub=page %}{% endif %}
         {% elsif page.date %}
           <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
         {% endif %}    
@@ -48,6 +49,13 @@ layout: default
 
       <section class="page__content" itemprop="text">
         {{ content }}
+
+        {% if page.collection == 'publications' and page.image %}
+          <figure class="pub__figure">
+            <img src="{{ base_path }}{{ page.image }}" alt="{{ page.image_alt | escape }}">
+            {% if page.image_credit %}<figcaption>Image credit: {{ page.image_credit }}</figcaption>{% endif %}
+          </figure>
+        {% endif %}
 
         {% if page.citation and page.paperurl and page.slidesurl %}
           <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}">Download Paper</a> | <a href="{{ page.slidesurl }}">Download Slides</a></p>
@@ -68,7 +76,7 @@ layout: default
         {% if site.data.ui-text[site.locale].meta_label %}
           <h4 class="page__meta-title">{{ site.data.ui-text[site.locale].meta_label }}</h4>
         {% endif %}
-        {% include page__taxonomy.html %}
+        {% unless page.collection == 'publications' %}{% include page__taxonomy.html %}{% endunless %}
       </footer>
 
       {% if page.share %}{% include social-share.html %}{% endif %}

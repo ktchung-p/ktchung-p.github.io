@@ -10,7 +10,10 @@ venue: 'Physical Review D 96, 034512 (2017)'
 #slidesurl: 'http://academicpages.github.io/files/slides1.pdf'
 paperurl: 'https://journals.aps.org/prd/abstract/10.1103/PhysRevD.96.034512'
 #citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
+arxiv: '1704.08995'
+image: '/images/coulomb-flux-tube.png'
+thumbnail: '/images/thumbs/coulomb-flux-tube.png'
+image_alt: 'picture of the Coulomb flux tube'
 ---
 
 Here we utilized numerical Monte Carlo simulation to demonstrate the presence of a flux tube between static charges in the instantaneous Coulomb potential in Coulomb gauge for SU(2) lattice gauge theory.
-![picture of the Coulomb flux tube](https://ktchung-p.github.io/images/coulomb-flux-tube.png)

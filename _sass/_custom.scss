@@ -35,3 +35,98 @@ ul.news-list {
 
   li { margin-bottom: 0.4em; }
 }
+
+/* ==========================================================================
+   Publications list and paper pages
+   ========================================================================== */
+
+h2.pub__group {
+  margin-top: 1.5em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid $lighter-gray;
+}
+
+article.pub {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 0 1.25em;
+  padding: 1.1em 0;
+  border-bottom: 1px solid $lighter-gray;
+
+  &:last-of-type { border-bottom: 0; }
+}
+
+.pub__thumb {
+  img, a { display: block; width: 100%; }
+  img {
+    height: auto;
+    border: 1px solid $lighter-gray;
+    border-radius: 3px;
+  }
+}
+
+.pub__body { min-width: 0; grid-column: 2; }
+.pub__thumb + .pub__body { grid-column: auto; }
+
+h3.pub__title {
+  margin: 0 0 0.3em;
+  font-size: $type-size-5;
+  line-height: 1.3;
+
+  a { text-decoration: none; }
+  a:hover { text-decoration: underline; }
+}
+
+.pub__authors,
+.pub__venue {
+  margin: 0 0 0.2em;
+  font-size: $type-size-6;
+  line-height: 1.45;
+}
+
+.pub__venue { color: $dark-gray; }
+
+.pub__links {
+  margin: 0.45em 0 0.3em;
+  font-size: $type-size-7;
+}
+
+a.pub__btn {
+  display: inline-block;
+  margin: 0 0.35em 0.25em 0;
+  padding: 0.15em 0.6em;
+  border: 1px solid $light-gray;
+  border-radius: 3px;
+  color: $dark-gray;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 0.02em;
+
+  &:hover { border-color: $link-color; color: $link-color; }
+}
+
+details.pub__summary {
+  font-size: $type-size-6;
+
+  summary {
+    cursor: pointer;
+    color: $link-color;
+    font-size: $type-size-7;
+    font-weight: bold;
+  }
+
+  p { margin: 0.5em 0 0; }
+}
+
+figure.pub__figure {
+  margin: 1.5em 0;
+
+  img { width: 100%; height: auto; }
+  figcaption { font-size: $type-size-7; color: $gray; margin-top: 0.4em; }
+}
+
+@media (max-width: 600px) {
+  article.pub { grid-template-columns: 1fr; }
+  .pub__thumb { max-width: 340px; margin-bottom: 0.6em; }
+  .pub__body { grid-column: auto; }
+}

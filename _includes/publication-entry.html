@@ -1,0 +1,24 @@
+{%- comment -%} One entry on the publications page. {%- endcomment -%}
+{% include base_path %}
+{% assign pub_year = post.date | date: "%Y" %}
+<article class="pub" id="{{ post.slug }}">
+  {% if post.image %}
+  <div class="pub__thumb">
+    <a class="figure-zoom" href="{{ base_path }}{{ post.image }}" title="{{ post.image_alt | escape }}">
+      <img src="{{ base_path }}{{ post.thumbnail | default: post.image }}" alt="{{ post.image_alt | escape }}" loading="lazy">
+    </a>
+  </div>
+  {% endif %}
+  <div class="pub__body">
+    <h3 class="pub__title"><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></h3>
+    {% if post.authors %}<p class="pub__authors">{{ post.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
+    <p class="pub__venue"><i>{{ post.venue }}</i>{% unless post.venue contains pub_year %} ({{ pub_year }}){% endunless %}</p>
+    {% include publication-links.html pub=post %}
+    {% if post.content != "" %}
+    <details class="pub__summary">
+      <summary>Summary</summary>
+      {{ post.content }}
+    </details>
+    {% endif %}
+  </div>
+</article>

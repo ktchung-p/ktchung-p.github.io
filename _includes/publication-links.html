@@ -1,0 +1,8 @@
+{%- comment -%} Link buttons for a publication. Pass pub=post (list) or pub=page (paper page). {%- endcomment -%}
+{%- assign pub = include.pub -%}
+<p class="pub__links">
+  {%- if pub.paperurl and pub.category != 'preprints' %}<a class="pub__btn" href="{{ pub.paperurl | strip }}">Journal</a>{% endif -%}
+  {%- if pub.arxiv %} <a class="pub__btn" href="https://arxiv.org/abs/{{ pub.arxiv }}">arXiv</a>{% endif -%}
+  {%- if pub.slidesurl %} <a class="pub__btn" href="{{ pub.slidesurl }}">Slides</a>{% endif -%}
+  {%- if pub.codeurl %} <a class="pub__btn" href="{{ pub.codeurl }}">Code</a>{% endif -%}
+</p>
