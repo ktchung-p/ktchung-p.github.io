@@ -214,12 +214,20 @@ article.talk:has(.talk__type--invited-talk)::before { background: $link-color; }
 }
 
 /* Colored talk buttons: one color per link type */
+/* Outlined, rounded buttons (filled on hover), so they read differently from
+   the filled, square talk-type labels. */
 @mixin filled-btn($c) {
-  border-color: $c;
-  background: $c;
-  color: #fff;
+  padding: 0.25em 0.85em;
+  border: 1.5px solid $c;
+  border-radius: 999px;
+  background: #fff;
+  color: $c;
+  font-size: 1.2em;  /* relative to the small .pub__links line */
+  letter-spacing: 0;
+  transition: background 0.15s, color 0.15s;
 
-  &:hover { background: darken($c, 8%); border-color: darken($c, 8%); color: #fff; }
+  i { margin-right: 0.2em; }
+  &:hover, &:focus { background: $c; border-color: $c; color: #fff; }
 }
 
 a.pub__btn--video    { @include filled-btn(#c4302b); }
