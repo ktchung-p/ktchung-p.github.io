@@ -1,0 +1,16 @@
+# News items shown on the home page, newest first.
+# date: free text shown as-is; text: Markdown.
+- date: "Nov 2026"
+  text: 'New preprint: [Potts order preempts emergence of 2-form U(1) spin liquidity in three-dimensional spin vorticity models](/publications/2026-Potts-heights-SVM/) (arXiv:2611.15845).'
+- date: "Sep 2026"
+  text: '[Geometrically frustrated quadrupoles on the pyrochlore lattice and generalized spin liquids](/publications/2025-quadrupoles/) published in *Physical Review X*.'
+- date: "Aug 2026"
+  text: '[Mapping the phase diagram of a frustrated magnet](/publications/2024-phase_diagram/) published in *Physical Review B*.'
+- date: "May 2026"
+  text: '[Spontaneously broken non-invertible symmetries in transverse-field Ising qudit chains](/publications/2025-Non-Inv-Sym_Breaking/) published in *Physical Review Letters*.'
+- date: "Mar 2026"
+  text: 'New preprint: [Fracton spin liquid and exotic frustrated phases in Ising-like octochlore magnets](/publications/2026-octochlore/) (arXiv:2603.12313).'
+- date: "Oct 2025"
+  text: '[Higgs phases and boundary criticality](/publications/2024-Higgs_Boundaries/) published in *SciPost Physics*.'
+- date: "2025"
+  text: 'Joined the Smalley-Curl Institute at Rice University as a Carl and Lillian Illig Postdoctoral Fellow.'

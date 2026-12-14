@@ -8,10 +8,10 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Kristian Tyn Kai Chung, Ph.D."
+title                    : "Kristian Tyn Kai Chung"
 title_separator          : "-"
-name                     : &name "Kristian"
-description              : &description "Postdoctoral Fellow"
+name                     : &name "Kristian Tyn Kai Chung"
+description              : &description "Kristian Tyn Kai Chung is a theoretical condensed matter physicist working on frustrated magnetism, lattice gauge theory, and generalized symmetries, and the Carl and Lillian Illig Postdoctoral Fellow at Rice University."
 url                      : https://ktchung-p.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ktchung-p/ktchung-p.github.io"
