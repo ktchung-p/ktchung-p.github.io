@@ -28,7 +28,7 @@ author:
   location         : "Houston, Texas, USA"
   employer         : "Rice University"
   uri              : # URL
-  email            : "ktchung@pks.mpg.de" 
+  email            : "kc218@rice.edu"
 
   # Academic websites
   arxiv            : "https://arxiv.org/a/chung_k_1.html"
@@ -135,7 +135,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : "citations-2.jpeg" # Open Graph/Twitter default site image (in /images/)
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
