@@ -9,7 +9,7 @@
   $(function () {
     $(".page__content img, .archive img").not(".author__avatar").each(function () {
       var $img = $(this);
-      if ($img.closest("a").length) return; // already a link
+      if ($img.closest("a").length) return; /* already a link */
       $img.wrap('<a class="figure-zoom" href="' + $img.attr("src").replace(/"/g, "&quot;") + '"' +
                 ' title="' + ($img.attr("alt") || "").replace(/"/g, "&quot;") + '"></a>');
     });
