@@ -14,9 +14,9 @@ My research focuses on the emergence of unconventional phases of matter in inter
 
 - **[Spin liquids and emergent gauge theories](/research/#spin-liquids):** the construction, classification, and stability of unconventional spin liquids, including higher-form and fracton spin liquids.
 - **[Multipolar constraints and unconventional Gauss laws](/research/#multipolar-constraints):** a symmetry-based route to designing frustrated magnets with higher-rank gauge structures.
-- **[Lattice gauge theories and Higgs phases](/research/#gauge-theories):** the phase structure of lattice gauge theories, and symmetry breaking at the boundaries of Higgs phases.
 - **[Generalized symmetries and many-body physics](/research/#generalized-symmetries):** the consequences of modulated and non-invertible symmetries for ground states, excitations, and dynamics.
 - **[Experimental realizations of exotic phases](/research/#experimental-realizations):** where these phases could be found in magnetic materials and synthetic quantum platforms, and how to identify them.
+- **[Lattice gauge theories and Higgs phases](/research/#gauge-theories):** the phase structure of lattice gauge theories, and symmetry breaking at the boundaries of Higgs phases.
 
 Read more on my [research page](/research/), or see my [publications](/publications/) and [CV](/cv/).
 

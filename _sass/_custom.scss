@@ -405,7 +405,7 @@ a.pub__btn--slides   { @include filled-btn(#7a4fa0); }
 .research-intro p { font-size: $type-size-5; color: $dark-gray; margin-bottom: 0.8em; }
 
 p.research-aside {
-  margin-top: 2em;
+  margin: 1.2em 0;
   font-size: $type-size-6;
   color: $gray;
   border-left: 3px solid $lighter-gray;
@@ -468,7 +468,7 @@ section.research-section > details {
   > summary {
     display: block;
     position: relative;
-    padding: 0.4em 2em 0.5em 0;
+    padding: 0.4em 2.6em 0.5em 0;
     border-bottom: 1px solid var(--c);
     cursor: pointer;
     list-style: none;
@@ -477,17 +477,16 @@ section.research-section > details {
     &:hover { background: #f6f7f8; }
     &:focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
 
-    /* chevron: points down when closed, up when open */
+    /* white chevron in a filled circle: points down when closed, up when open */
     &::after {
       content: "";
       position: absolute;
-      right: 0.6em;
-      top: 1.05em;
-      width: 0.5em;
-      height: 0.5em;
-      border: solid var(--c);
-      border-width: 0 2px 2px 0;
-      transform: rotate(45deg);
+      right: 0.2em;
+      top: 0.55em;
+      width: 1.6em;
+      height: 1.6em;
+      border-radius: 50%;
+      background: var(--c) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 6.2l4 4 4-4' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 80% no-repeat;
       transition: transform 0.15s;
     }
 
@@ -496,7 +495,7 @@ section.research-section > details {
   &[open] {
     margin-bottom: 2.5em;
     > summary { margin-bottom: 0.8em; }
-    > summary::after { top: 1.3em; transform: rotate(-135deg); }
+    > summary::after { transform: rotate(180deg); }
   }
 }
 

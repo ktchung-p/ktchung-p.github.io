@@ -22,6 +22,8 @@ Alongside these theoretical investigations, I am interested in the realization o
   <div><dt>Realization</dt><dd>How can these phenomena be realized and detected in physical systems?</dd></div>
 </dl>
 
+<p class="research-aside"><i class="fas fa-cube" aria-hidden="true"></i> You'll note I am a big fan of making nice 3D figures (which I make using Mathematica); you'll find lots more on my <a href="/publications/">publications page</a> and in my papers.</p>
+
 <div class="research-sections__bar">
 <h2 class="research-themes__h">Research areas</h2>
 <button type="button" class="research-sections__toggle" hidden>Expand all</button>
@@ -100,31 +102,6 @@ I am interested in developing this approach into a systematic framework for desi
 </details>
 </section>
 
-<section id="gauge-theories" class="cv-section research-section research-section--gauge" markdown="1">
-<details markdown="1">
-<summary>
-<h2 class="cv-h"><i class="fas fa-project-diagram" aria-hidden="true"></i>Lattice gauge theories and Higgs phases</h2>
-<span class="research-section__teaser">The phase structure of lattice gauge theories, and symmetry breaking at the boundaries of Higgs phases.</span>
-</summary>
-
-Complementing my work on emergent gauge theories, I study more fundamental questions concerning the phase structure of lattice gauge theories and their interplay with symmetry.
-
-In particular, my collaborators and I have investigated the [symmetry-breaking nature of Higgs phases](/publications/2024-Higgs_Boundaries/), demonstrating that they exhibit spontaneous symmetry breaking at their boundaries under appropriate boundary conditions.
-This holds for Abelian, non-Abelian, and higher-form gauge theories coupled to Higgs fields.
-
-<figure class="research-fig research-fig--wide">
-  <img src="/images/Higgs_figures.webp" width="1823" height="589" loading="lazy" decoding="async" alt="Phase diagrams of the Abelian and SU(2) Higgs models, and an illustration of the higher-form case">
-  <figcaption><strong>Higgs phases break symmetry at their boundaries.</strong> Left: phase diagram of the Abelian Higgs model, where a boundary phase transition separates the Higgs and confined regimes. Center: boundary transition lines in the SU(2) Higgs model for different ratios <em>α</em> of boundary to bulk coupling. Right: the same mechanism in a higher-form gauge theory.</figcaption>
-</figure>
-
-I am interested in how insights from lattice gauge theory can inform our understanding of emergent gauge structures, confinement, and phase transitions in condensed matter systems.
-
-<h3 class="cv-subhead">Related papers</h3>
-{% include research-papers.html papers="2024-Higgs_Boundaries,2017-Coulomb-Flux-Tube" %}
-
-</details>
-</section>
-
 <section id="generalized-symmetries" class="cv-section research-section research-section--sym" markdown="1">
 <details markdown="1">
 <summary>
@@ -177,7 +154,30 @@ Synthetic quantum platforms offer a complementary route, in which model Hamilton
 </details>
 </section>
 
-<p class="research-aside"><i class="fas fa-cube" aria-hidden="true"></i> You'll note I am a big fan of making nice 3D figures (which I make using Mathematica); you'll find lots more on my <a href="/publications/">publications page</a> and in my papers.</p>
+<section id="gauge-theories" class="cv-section research-section research-section--gauge" markdown="1">
+<details markdown="1">
+<summary>
+<h2 class="cv-h"><i class="fas fa-project-diagram" aria-hidden="true"></i>Lattice gauge theories and Higgs phases</h2>
+<span class="research-section__teaser">The phase structure of lattice gauge theories, and symmetry breaking at the boundaries of Higgs phases.</span>
+</summary>
+
+Complementing my work on emergent gauge theories, I study more fundamental questions concerning the phase structure of lattice gauge theories and their interplay with symmetry.
+
+In particular, my collaborators and I have investigated the [symmetry-breaking nature of Higgs phases](/publications/2024-Higgs_Boundaries/), demonstrating that they exhibit spontaneous symmetry breaking at their boundaries under appropriate boundary conditions.
+This holds for Abelian, non-Abelian, and higher-form gauge theories coupled to Higgs fields.
+
+<figure class="research-fig research-fig--wide">
+  <img src="/images/Higgs_figures.webp" width="1823" height="589" loading="lazy" decoding="async" alt="Phase diagrams of the Abelian and SU(2) Higgs models, and an illustration of the higher-form case">
+  <figcaption><strong>Higgs phases break symmetry at their boundaries.</strong> Left: phase diagram of the Abelian Higgs model, where a boundary phase transition separates the Higgs and confined regimes. Center: boundary transition lines in the SU(2) Higgs model for different ratios <em>α</em> of boundary to bulk coupling. Right: the same mechanism in a higher-form gauge theory.</figcaption>
+</figure>
+
+I am interested in how insights from lattice gauge theory can inform our understanding of emergent gauge structures, confinement, and phase transitions in condensed matter systems.
+
+<h3 class="cv-subhead">Related papers</h3>
+{% include research-papers.html papers="2024-Higgs_Boundaries,2017-Coulomb-Flux-Tube" %}
+
+</details>
+</section>
 
 <script>
   /* Collapsible sections: open the one a link points to, "Expand all", and open everything for printing */
