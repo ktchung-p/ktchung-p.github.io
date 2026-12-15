@@ -35,8 +35,8 @@ News
 {% for item in year.items %}
 {% assign month = item.date | remove: year.name | strip %}
 <article class="talk news-item news-item--{{ item.type | slugify }}">
-<div class="news-item__meta"><span class="talk__type">{{ item.type }}</span>{{ month }}</div>
-<div class="news-item__text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+<div class="news-item__month">{{ month }}</div>
+<div class="news-item__text"><span class="talk__type">{{ item.type }}</span>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
 </article>
 {% endfor %}
 </div>

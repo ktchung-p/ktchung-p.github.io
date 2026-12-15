@@ -387,21 +387,26 @@ a.pub__btn--slides   { @include filled-btn(#7a4fa0); }
   h2.talk-year__label { text-align: left; padding-top: 0.6em; }
 }
 
-/* Home page news: the talks timeline, with a label color per kind of news */
+/* Home page news: the talks timeline, one compact row per item (month | label and text),
+   with a label color per kind of news */
 .news-timeline {
-  margin-bottom: 2em;
+  margin-bottom: 1.5em;
 
-  article.news-item { padding: 0.5em 0; &::before { top: 0.75em; } }
-  h2.talk-year__label { padding-top: 0.35em; }
+  .talk-year__items { padding-left: 1em; }
+  h2.talk-year__label { padding-top: 0.1em; font-size: 1.1em; }
+
+  article.news-item {
+    display: grid;
+    grid-template-columns: 2.7em 1fr;
+    padding: 0.22em 0;
+    font-size: 0.9em;
+    line-height: 1.35;
+
+    &::before { left: calc(-1.111em - 6px); top: 0.55em; }  /* 1em of the parent's text size */
+  }
 }
 
-.news-item__meta {
-  font-size: 0.85em;
-  color: $gray;
-
-  .talk__type { font-size: 0.75em; }
-}
-.news-item__text { font-size: 0.9em; line-height: 1.45; }
+.news-item__month { color: $gray; }
 
 /* same colors as the arXiv and Journal buttons */
 @each $type, $c in ("preprint": #b31b1b, "published": #2f6f9f, "position": #3f8a5a) {
