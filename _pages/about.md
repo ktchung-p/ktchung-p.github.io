@@ -20,7 +20,7 @@ My research focuses on the emergence of unconventional phases of matter in inter
 
 Read more on my [research page](/research/), or see my [publications](/publications/) and [CV](/cv/).
 
-![depiction of a 1-form and 2-form spin liquid](/images/spin_liquids.webp){: width="1256" height="642"}
+{% include nets-figure.html row=true %}
 
 News
 =====

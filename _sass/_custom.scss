@@ -547,35 +547,39 @@ section.research-section {
     margin-bottom: 0.6em;
     i { font-size: 0.6em; flex: none; }
   }
+}
 
-  /* captioned figures, centered (click to enlarge) */
-  figure.research-fig {
-    display: block;
-    max-width: 66%;
-    margin: 1.2em auto 1.4em;
+/* captioned figures, centered (click to enlarge) */
+section.page__content figure.research-fig {
+  display: block;
+  max-width: 66%;
+  margin: 1.2em auto 1.4em;
 
-    &.research-fig--wide { max-width: 100%; }
-    @media (max-width: 600px) { max-width: 100%; }
+  &.research-fig--wide { max-width: 100%; }
+  @media (max-width: 600px) { max-width: 100%; }
 
-    a.figure-zoom, img { display: block; width: 100%; height: auto; margin: 0; }
+  a.figure-zoom, img { display: block; width: 100%; height: auto; margin: 0; }
 
-    /* several separate panels in a row, each with a title; stacked on phones */
-    .research-fig__panels {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1em 1.25em;
-      align-items: start;
-      @media (max-width: 600px) { grid-template-columns: minmax(0, 18em); justify-content: center; }
-    }
-    .research-fig__title {
-      margin: 0 0 0.6em;
-      text-align: center;
-      font-weight: bold;
-      line-height: 1.3;
-      span { font-weight: normal; color: $gray; }
-    }
-    figcaption { margin-top: 0.5em; font-size: $type-size-6; line-height: 1.45; color: $dark-gray; }
+  /* several separate panels in a row, each with a title; stacked on phones */
+  .research-fig__panels {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1em 1.25em;
+    align-items: start;
+    @media (max-width: 600px) { grid-template-columns: minmax(0, 18em); justify-content: center; }
   }
+  .research-fig__title {
+    margin: 0 0 0.6em;
+    text-align: center;
+    font-weight: bold;
+    line-height: 1.3;
+    span { font-weight: normal; color: $gray; }
+  }
+  /* home page: panels stay side by side on phones */
+  &.research-fig--row .research-fig__panels {
+    @media (max-width: 600px) { grid-template-columns: repeat(3, 1fr); gap: 0.5em; }
+  }
+  figcaption { margin-top: 0.5em; font-size: $type-size-6; line-height: 1.45; color: $dark-gray; }
 }
 
 .paper-cards {
