@@ -168,15 +168,6 @@ section.cv-section > p { font-size: $type-size-6; margin: 0.4em 0 0; }
   .cv-item__body::before { top: -0.95em; }
 }
 
-/* Home page news list */
-ul.news-list {
-  list-style: none;
-  padding-left: 0;
-  margin-left: 0;
-
-  li { margin-bottom: 0.4em; }
-}
-
 /* ==========================================================================
    Publications list and paper pages
    ========================================================================== */
@@ -394,6 +385,28 @@ a.pub__btn--slides   { @include filled-btn(#7a4fa0); }
 @media (max-width: 600px) {
   section.talk-year { grid-template-columns: 1fr; }
   h2.talk-year__label { text-align: left; padding-top: 0.6em; }
+}
+
+/* Home page news: the talks timeline, with a label color per kind of news */
+.news-timeline {
+  margin-bottom: 2em;
+
+  article.news-item { padding: 0.5em 0; &::before { top: 0.75em; } }
+  h2.talk-year__label { padding-top: 0.35em; }
+}
+
+.news-item__meta {
+  font-size: 0.85em;
+  color: $gray;
+
+  .talk__type { font-size: 0.75em; }
+}
+.news-item__text { font-size: 0.9em; line-height: 1.45; }
+
+/* same colors as the arXiv and Journal buttons */
+@each $type, $c in ("preprint": #b31b1b, "published": #2f6f9f, "position": #3f8a5a) {
+  .news-item--#{$type} .talk__type { background: $c; color: #fff; }
+  article.talk.news-item--#{$type}::before { border-color: $c; }
 }
 
 /* ==========================================================================

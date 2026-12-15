@@ -25,11 +25,24 @@ Read more on my [research page](/research/), or see my [publications](/publicati
 News
 =====
 
-<ul class="news-list">
-{% for item in site.data.news limit: 6 %}
-  <li><strong>{{ item.date }}</strong> — {{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+<div class="news-timeline">
+{% assign news = site.data.news | slice: 0, 6 %}
+{% assign news_by_year = news | group_by_exp: "n", "n.date | split: ' ' | last" %}
+{% for year in news_by_year %}
+<section class="talk-year">
+<h2 class="talk-year__label">{{ year.name }}</h2>
+<div class="talk-year__items">
+{% for item in year.items %}
+{% assign month = item.date | remove: year.name | strip %}
+<article class="talk news-item news-item--{{ item.type | slugify }}">
+<div class="news-item__meta"><span class="talk__type">{{ item.type }}</span>{{ month }}</div>
+<div class="news-item__text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+</article>
 {% endfor %}
-</ul>
+</div>
+</section>
+{% endfor %}
+</div>
 
 Outside physics
 =====
