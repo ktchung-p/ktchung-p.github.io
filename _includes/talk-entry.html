@@ -1,8 +1,8 @@
 {%- comment -%} One entry on the talks page. {%- endcomment -%}
 {% include base_path %}
 <article class="talk" id="{{ post.slug }}">
-  <h3 class="pub__title">{% assign body = post.content | strip %}{% if body != "" %}<a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</h3>
-  <p class="pub__venue"><span class="talk__type talk__type--{{ post.type | slugify }}">{{ post.type }}</span> {% if post.venue %}{{ post.venue }}{% endif %}{% if post.location %}, {{ post.location }}{% endif %}{% unless post.date_precision == 'year' %} · {{ post.date | date: "%B %Y" }}{% endunless %}</p>
+  <h3 class="pub__title">{{ post.title }}</h3>
+  <p class="pub__venue"><span class="talk__type talk__type--{{ post.type | slugify }}">{{ post.type }}</span> {% if post.venue %}{{ post.venue }}{% endif %}{% if post.location %}, {{ post.location }}{% endif %}{% if post.date_precision == 'month' %} · {{ post.date | date: "%B %Y" }}{% elsif post.date_precision != 'year' %} · {{ post.date | date: "%B %-d, %Y" }}{% endif %}</p>
   {% if post.award %}<p class="talk__award">{{ post.award }}</p>{% endif %}
   {% include talk-links.html talk=post %}
 </article>
