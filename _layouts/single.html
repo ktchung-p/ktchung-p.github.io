@@ -53,7 +53,7 @@ layout: default
         {% if page.collection == 'publications' and page.image %}
           <figure class="pub__figure">
             <img src="{{ base_path }}{{ page.image }}" alt="{{ page.image_alt | escape }}">
-            {% if page.image_credit %}<figcaption>Image credit: {{ page.image_credit }}</figcaption>{% endif %}
+            {% if page.image_caption or page.image_credit %}<figcaption>{{ page.image_caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if page.image_credit %} Image credit: {{ page.image_credit }}.{% endif %}</figcaption>{% endif %}
           </figure>
         {% endif %}
 

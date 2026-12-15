@@ -14,6 +14,7 @@ arxiv: '2508.11003'
 image: '/images/non-inv-sym-breaking.png'
 thumbnail: '/images/thumbs/non-inv-sym-breaking.png'
 image_alt: 'local order parameter, entanglement spectrum, and string order parameter'
+image_caption: '**Local and non-local order in the same phase.** Numerical results for a chain with Rep(*D*<sub>3</sub>) symmetry, which is spontaneously broken for *h*/*J* < 1, where *h*/*J* is the strength of the transverse field. Left: local order parameter in each of the three types of ground state, labeled by the irreps of *D*<sub>3</sub>. Center: entanglement spectrum of the ground state labeled by the two-dimensional irrep *E*, with degenerate levels in red; every level is degenerate in the symmetry-broken phase. Right: string order parameter in the same state for strings of different length *l*.'
 image_credit: 'Umberto Borla'
 ---
 

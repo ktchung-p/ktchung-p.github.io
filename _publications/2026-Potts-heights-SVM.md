@@ -10,6 +10,7 @@ arxiv: '2611.15845'
 image: '/images/pinch-point-smearing.png'
 thumbnail: '/images/thumbs/pinch-point-smearing.png'
 image_alt: 'smearing of pinch points at zero temperature by height locking'
+image_caption: '**Height locking smears the pinch points.** Spin structure factors of spin vorticity models on the pyrochlore (a), octochlore (b), and cubichlore (c) lattices. The left half of each panel shows the ideal spin liquid, with sharp pinch points, and the right half shows Monte Carlo simulations at zero temperature. The insets show cuts through a pinch point, whose width is set by the inverse of the locking length *ξ<sub>g</sub>*. The shorter the locking length, the more the pinch points are smeared.'
 image_credit: 'Michael Burke'
 ---
 

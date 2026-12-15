@@ -14,6 +14,7 @@ arxiv: '1704.08995'
 image: '/images/coulomb-flux-tube.png'
 thumbnail: '/images/thumbs/coulomb-flux-tube.png'
 image_alt: 'picture of the Coulomb flux tube'
+image_caption: '**A flux tube in the Coulomb energy density.** Two views of the color Coulomb energy density around a static quark–antiquark pair separated by five lattice spacings, from simulations of SU(2) lattice gauge theory in Coulomb gauge. The energy is concentrated along the line joining the two charges. The vertical scale is logarithmic.'
 ---
 
 Here we utilized numerical Monte Carlo simulation to demonstrate the presence of a flux tube between static charges in the instantaneous Coulomb potential in Coulomb gauge for SU(2) lattice gauge theory.

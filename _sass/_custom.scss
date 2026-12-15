@@ -275,7 +275,7 @@ figure.pub__figure {
   margin: 1.5em 0;
 
   img { width: 100%; height: auto; }
-  figcaption { font-size: $type-size-7; color: $gray; margin-top: 0.4em; }
+  figcaption { margin-top: 0.5em; font-size: $type-size-6; line-height: 1.45; color: $dark-gray; }
 }
 
 @media (max-width: 600px) {

@@ -14,6 +14,7 @@ arxiv: '2411.03429'
 image: '/images/2024-phase-diagram-pyro.png'
 thumbnail: '/images/thumbs/2024-phase-diagram-pyro.png'
 image_alt: 'a map of the phase diagram'
+image_caption: '**The phase diagram of pyrochlore magnets in three dimensions.** Left: the phase diagram seen from the side (a) and from above (b), and a deformed version (c) that brings out its topology. Colors denote the irreducible representation of the ground state. Phases meet in threes along lines that run between the Heisenberg antiferromagnet (HAFM) and its dual. Right: surfaces of constant canting angle, labeled by the parameter *α*, all intersect along the locus where the two *T*<sub>1</sub> irreps are degenerate (blue).'
 ---
 
 In this paper I have mapped in detail the phase diagram of pseudo-spin-1/2 pyrochlore magnets including all symmetry-allowed nearest-neighbor anisotropic interactions. I show how to organize spins into multipole moments, whose components correspond to different irreducible representations (irreps) of the lattice point group, each corresponding to a different ground state. I then demonstrate how to invert the couplings in order to comprehensively explore all ways that the different irreps can be made degenerate, which allows me to draw a clear picture of the phase diagram and explore a variety of interesting features in it, including a special locus about which families of Hamiltonians have a non-trivial winding number.

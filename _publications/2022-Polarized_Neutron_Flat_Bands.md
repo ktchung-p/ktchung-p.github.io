@@ -13,7 +13,8 @@ paperurl: 'https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.128.107201'
 arxiv: '2108.07816'
 image: '/images/NSF_figures.png'
 thumbnail: '/images/thumbs/NSF_figures.png'
-image_alt: 'some pictures from the paper'
+image_alt: 'Polarized neutron scattering cross sections of spin ice: simulation, theory, and experiment'
+image_caption: '**Flat bands hide in the non-spin-flip channel.** Left: the pyrochlore lattice (a) and a spin configuration obeying the ice rule on one tetrahedron (b). Center: polarized neutron scattering cross sections of nearest-neighbor spin ice at three temperatures. The non-spin-flip channel (c–e) is featureless, while the spin-flip channel (f–h) develops pinch points (white circles). Right: non-spin-flip scattering measured in Ho<sub>2</sub>Ti<sub>2</sub>O<sub>7</sub> (left half, adapted from Fennell et al., Science 326, 415 (2009)) and calculated for dipolar spin ice (right half).'
 ---
 
 In this work we studied the use of polarized neutron scattering to expose the correlations of flat band modes in a frustrated magnet. In particular we explained the "flat NSF", i.e. the featureless non-spin-flip scattering cross section, of nearest-neighbor spin ice, and demonstrated how it attains features in dipolar spin ice.
