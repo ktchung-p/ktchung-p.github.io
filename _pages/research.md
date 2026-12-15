@@ -43,7 +43,14 @@ Using insights from Hodge theory and differential forms, I introduced a microsco
 Whereas spins in conventional spin ice organize into strings whose endpoints carry point-like excitations, spins in a 2-form spin liquid organize into membranes whose boundaries carry line-like excitations.
 In a [fracton spin liquid](/publications/2026-octochlore/), they organize into cage-nets, built from straight strings that meet in threes at corners, whose open ends carry excitations that can only move along a line.
 
-{% include nets-figure.html %}
+<figure class="research-fig research-fig--wide">
+  <div class="research-fig__panels">
+    <div><p class="research-fig__title">1-form<br><span>string net</span></p><img src="/images/string-net.webp" width="1253" height="1300" loading="lazy" decoding="async" alt="An open string of spins in spin ice, ending on two point-like charges"></div>
+    <div><p class="research-fig__title">2-form<br><span>membrane net</span></p><img src="/images/membrane-net.webp" width="1300" height="1139" loading="lazy" decoding="async" alt="An open membrane of spins in the spin vorticity model, bounded by a line-like excitation"></div>
+    <div><p class="research-fig__title">Rank-2<br><span>cage net</span></p><img src="/images/cage-net-jungle-gym.webp" width="1460" height="1349" loading="lazy" decoding="async" alt="An open cage-net of spins in a fracton spin liquid, with three open ends carrying lineons"></div>
+  </div>
+  <figcaption><strong>Strings, membranes, and cages.</strong> In spin ice, an open string of spins (yellow) ends on point-like charges. In the spin vorticity model, an open membrane of spins (green) ends on a line-like excitation (red). In a fracton spin liquid, an open cage-net ends on lineons (spheres), each of which can move only along the direction matching its color.</figcaption>
+</figure>
 
 My current research focuses on the construction, classification, and stability of unconventional spin liquids, including fracton spin liquids, whose excitations exhibit restricted mobility.
 I am particularly interested in identifying the microscopic ingredients necessary for these phases to emerge, and in understanding the mechanisms by which spin liquidity can break down.

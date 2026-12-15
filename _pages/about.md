@@ -2,6 +2,7 @@
 permalink: /
 title: "Kristian Tyn Kai Chung"
 author_profile: true
+banner: nets-banner.html
 redirect_from: 
   - /about/
   - /about.html
@@ -19,8 +20,6 @@ My research focuses on the emergence of unconventional phases of matter in inter
 - **[Lattice gauge theories and Higgs phases](/research/#gauge-theories):** the phase structure of lattice gauge theories, and symmetry breaking at the boundaries of Higgs phases.
 
 Read more on my [research page](/research/), or see my [publications](/publications/) and [CV](/cv/).
-
-{% include nets-figure.html row=true %}
 
 News
 =====
