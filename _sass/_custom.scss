@@ -1,9 +1,9 @@
-/* Outlined, rounded buttons (filled on hover), so they read differently from
+/* Outlined buttons with softly rounded corners (filled on hover), so they read differently from
    the filled, square talk-type labels. */
 @mixin filled-btn($c) {
   padding: 0.25em 0.85em;
   border: 1.5px solid $c;
-  border-radius: 999px;
+  border-radius: 6px;
   background: #fff;
   color: $c;
   font-size: 1.2em;  /* relative to the small .pub__links line */
@@ -256,7 +256,7 @@ details.pub__summary {
     cursor: pointer;
     padding: 0.2em 0.85em;
     border: 1.5px solid $light-gray;
-    border-radius: 999px;
+    border-radius: 6px;
     color: $dark-gray;
     font-weight: bold;
     user-select: none;
