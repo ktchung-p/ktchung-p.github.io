@@ -331,8 +331,8 @@ article.talk {
 
 /* One color per talk type: the label is filled, and the timeline dot matches */
 $talk-type-colors: (
-  "invited-talk":     $link-color,
-  "invited-seminar":  #b5475d,
+  "invited-talk":     #b5475d,
+  "invited-seminar":  $link-color,
   "contributed-talk": #7a6a9a,
   "poster":           #3f8a5a,
   "tutorial":         #c27c1e,
@@ -345,7 +345,7 @@ $talk-type-colors: (
   article.talk:has(.talk__type--#{$type})::before { border-color: $c; }
 }
 
-article.talk:has(.talk__type--invited-talk)::before { background: $link-color; }
+article.talk:has(.talk__type--invited-talk)::before { background: #b5475d; }
 
 .talk__award {
   margin: 0.2em 0 0;
