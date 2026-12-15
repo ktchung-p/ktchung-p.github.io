@@ -1,0 +1,44 @@
+# Entries for the CV page (_pages/cv.md). Publications and talks come from the
+# _publications and _talks collections. Keep in sync with the public CV PDF;
+# no personal contact details, referees, or "in review" notes.
+
+experience:
+  - what: "Carl and Lillian Illig Postdoctoral Fellow"
+    where: "Smalley-Curl Institute, Rice University"
+    when: "2025 – present"
+    current: true
+  - what: "Postdoctoral Fellow"
+    where: "Max Planck Institute for the Physics of Complex Systems"
+    when: "2023 – 2025"
+
+education:
+  - what: "Ph.D. Physics"
+    where: "University of Waterloo"
+    when: "2017 – 2023"
+  - what: "M.Sc. Physics"
+    where: "San Francisco State University"
+    when: "2014 – 2017"
+  - what: "B.Sc. Physics"
+    where: "University of the Pacific"
+    when: "2008 – 2013"
+
+awards:
+  - what: "Best Poster Award"
+    where: "Fractionalization and Emergent Gauge Fields in Quantum Matter, ICTP"
+    when: "2023"
+  - what: "W.B. Pearson Medal"
+    where: "University of Waterloo"
+    when: "2022"
+  - what: "Robert W. Maxwell Memorial Scholarship"
+    where: "San Francisco State University"
+    when: "2016"
+
+organizing:
+  - what: "[Generalized Symmetries Journal Club](https://generalized-symmetries-journal-club.github.io)"
+    role: "Founder & Organizer"
+    where: "MPI-PKS"
+    when: "2023 – 2025"
+  - what: "[Quantum Matters Grad Talks](https://sites.google.com/view/qmgradtalks)"
+    role: "Cofounder & Organizer"
+    where: "University of Waterloo"
+    when: "2019 – 2022"

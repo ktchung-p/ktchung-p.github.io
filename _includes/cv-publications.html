@@ -1,0 +1,20 @@
+{%- comment -%} Publications for the CV page, newest first, from the collection. {%- endcomment -%}
+{% include base_path %}
+{% assign n = 0 %}
+{% for category in site.publication_category %}{% assign c = site.publications | where: "category", category[0] %}{% assign n = n | plus: c.size %}{% endfor %}
+{% for category in site.publication_category %}
+  {% assign pubs = site.publications | where: "category", category[0] | reverse %}
+  {% if pubs.size > 0 %}
+  <h3 class="cv-subhead">{{ category[1].title }}</h3>
+  <ol class="cv-pubs" reversed start="{{ n }}">
+  {% for p in pubs %}
+    <li>
+      <a class="cv-pubs__title" href="{{ base_path }}{{ p.url }}">{{ p.title }}</a><br>
+      <span class="cv-pubs__authors">{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+      <span class="cv-pubs__venue{% if p.category == 'preprints' %} cv-pubs__venue--preprint{% endif %}">{{ p.venue }}</span>
+    </li>
+  {% endfor %}
+  </ol>
+  {% assign n = n | minus: pubs.size %}
+  {% endif %}
+{% endfor %}

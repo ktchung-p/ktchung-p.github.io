@@ -1,30 +1,171 @@
+/* Outlined, rounded buttons (filled on hover), so they read differently from
+   the filled, square talk-type labels. */
+@mixin filled-btn($c) {
+  padding: 0.25em 0.85em;
+  border: 1.5px solid $c;
+  border-radius: 999px;
+  background: #fff;
+  color: $c;
+  font-size: 1.2em;  /* relative to the small .pub__links line */
+  letter-spacing: 0;
+  transition: background 0.15s, color 0.15s;
+
+  i { margin-right: 0.2em; }
+  &:hover, &:focus { background: $c; border-color: $c; color: #fff; }
+}
+
 /* ==========================================================================
    Site-specific styles (CV tables, news list)
    ========================================================================== */
 
 /* CV entries: "what | where | when" rows without table chrome */
-table.cv-table {
-  display: table;
-  width: 100%;
-  margin-bottom: 1.5em;
-  border: 0;
-  font-size: $type-size-5;
+/* ==========================================================================
+   CV page: one accent color per section (set as --c on the section),
+   colored icon headings, and a dated timeline like the talks page.
+   ========================================================================== */
 
-  td {
-    border: 0;
-    padding: 0.35em 0.75em 0.35em 0;
-    vertical-align: top;
+.cv-download { margin: 0 0 0.75em; font-size: $type-size-7; }
+a.pub__btn--cv { @include filled-btn(#9c3d54); }
+
+.cv-lede { font-size: $type-size-5; color: $dark-gray; }
+
+section.cv-section {
+  --c: #{$link-color};
+  margin-top: 1.4em;
+
+  &--experience { --c: #2f6f9f; }
+  &--education  { --c: #3f8a5a; }
+  &--pubs       { --c: #7a6a9a; }
+  &--talks      { --c: #c27c1e; }
+  &--awards     { --c: #b8901a; }
+  &--teaching   { --c: #c4302b; }
+  &--organizing { --c: #2a8c8c; }
+  &--skills     { --c: #5b6b7a; }
+  &--refs       { --c: #9c3d54; }
+}
+
+h2.cv-h {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  margin: 0 0 0.35em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid var(--c);
+  color: var(--c);
+  font-size: $type-size-6;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+
+  i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.7em;
+    height: 1.7em;
+    border-radius: 50%;
+    background: var(--c);
+    color: #fff;
+    font-size: 0.68em;
   }
+}
 
-  td:first-child { font-weight: bold; width: 45%; }
-  td:last-child  { text-align: right; white-space: nowrap; padding-right: 0; }
+h3.cv-subhead {
+  margin: 0.6em 0 0.1em;
+  font-size: $type-size-7;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--c);
+}
 
-  thead { display: none; }
+/* timeline: dates in a left gutter, a rule, and a dot per entry */
+.cv-list { margin-bottom: 0.5em; }
 
-  @media (max-width: 600px) {
-    tr { display: block; margin-bottom: 0.75em; }
-    td { display: block; width: auto !important; padding: 0; text-align: left !important; }
+.cv-item {
+  display: grid;
+  grid-template-columns: 7.5em 1fr;
+  gap: 0 1em;
+  font-size: $type-size-6;
+}
+
+.cv-item__when {
+  text-align: right;
+  color: $gray;
+  padding-top: 0.2em;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.cv-item__body {
+  position: relative;
+  padding: 0.2em 0 0.2em 1.1em;
+  border-left: 2px solid $lighter-gray;
+  line-height: 1.4;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: -6px;
+    top: 0.55em;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid var(--c);
   }
+}
+
+.cv-item--current .cv-item__body::before { background: var(--c); }
+.cv-item--current .cv-item__when { color: var(--c); font-weight: bold; }
+
+/* one line per entry: what - where (wraps on narrow screens) */
+.cv-item__what, .cv-item__where { display: inline; }
+.cv-item__what { font-weight: bold; }
+.cv-item__where { color: $gray; }
+.cv-item__where::before { content: " \00b7  "; }
+
+.cv-section--awards .cv-item__what::before { content: "\2605\00a0"; color: var(--c); }
+
+/* publications */
+ol.cv-pubs {
+  margin: 0 0 0.5em;
+  padding-left: 2em;
+  font-size: $type-size-6;
+
+  li { margin-bottom: 0.45em; line-height: 1.4; padding-left: 0.2em; }
+  li::marker { color: var(--c); font-weight: bold; }
+}
+
+a.cv-pubs__title { font-weight: bold; text-decoration: none; }
+a.cv-pubs__title:hover { text-decoration: underline; }
+
+.cv-pubs__venue {
+  display: inline-block;
+  margin-left: 0.3em;
+  padding: 0 0.45em;
+  border-radius: 3px;
+  background: var(--c);
+  color: #fff;
+  font-size: 0.82em;
+  font-weight: bold;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.cv-pubs__venue--preprint { background: #c27c1e; }
+
+/* bulleted sections get colored markers */
+section.cv-section ul { margin: 0.3em 0 0; font-size: $type-size-6; }
+section.cv-section ul li { margin-bottom: 0.15em; }
+section.cv-section ul li::marker { color: var(--c); }
+section.cv-section > p { font-size: $type-size-6; margin: 0.4em 0 0; }
+
+@media (max-width: 600px) {
+  .cv-item { grid-template-columns: 1fr; }
+  .cv-item__when { text-align: left; padding: 0.3em 0 0 1.1em; border-left: 2px solid $lighter-gray; }
+  .cv-item__body { padding-top: 0; }
+  .cv-item__body::before { top: -0.95em; }
 }
 
 /* Home page news list */
@@ -191,6 +332,7 @@ article.talk {
 /* One color per talk type: the label is filled, and the timeline dot matches */
 $talk-type-colors: (
   "invited-talk":     $link-color,
+  "invited-seminar":  #b5475d,
   "contributed-talk": #7a6a9a,
   "poster":           #3f8a5a,
   "tutorial":         #c27c1e,
@@ -214,21 +356,6 @@ article.talk:has(.talk__type--invited-talk)::before { background: $link-color; }
 }
 
 /* Colored talk buttons: one color per link type */
-/* Outlined, rounded buttons (filled on hover), so they read differently from
-   the filled, square talk-type labels. */
-@mixin filled-btn($c) {
-  padding: 0.25em 0.85em;
-  border: 1.5px solid $c;
-  border-radius: 999px;
-  background: #fff;
-  color: $c;
-  font-size: 1.2em;  /* relative to the small .pub__links line */
-  letter-spacing: 0;
-  transition: background 0.15s, color 0.15s;
-
-  i { margin-right: 0.2em; }
-  &:hover, &:focus { background: $c; border-color: $c; color: #fff; }
-}
 
 a.pub__btn--video    { @include filled-btn(#c4302b); }
 a.pub__btn--abstract { @include filled-btn(#2f6f9f); }

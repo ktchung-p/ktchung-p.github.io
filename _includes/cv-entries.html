@@ -1,0 +1,12 @@
+{%- comment -%} Rows of a CV section. Pass items=site.data.cv.<section>. {%- endcomment -%}
+<div class="cv-list">
+{%- for e in include.items %}
+  <div class="cv-item{% if e.current %} cv-item--current{% endif %}">
+    <div class="cv-item__when">{{ e.when }}</div>
+    <div class="cv-item__body">
+      <div class="cv-item__what">{{ e.what | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+      <div class="cv-item__where">{% if e.role %}{{ e.role }}, {% endif %}{{ e.where }}</div>
+    </div>
+  </div>
+{%- endfor %}
+</div>

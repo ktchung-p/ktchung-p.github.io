@@ -1,0 +1,13 @@
+{%- comment -%} Talks of one type for the CV page. Pass type="Invited talk". {%- endcomment -%}
+{% include base_path %}
+<div class="cv-list">
+{%- for t in site.talks reversed %}{% if t.type == include.type %}
+  <div class="cv-item">
+    <div class="cv-item__when">{{ t.date | date: "%Y" }}</div>
+    <div class="cv-item__body">
+      <div class="cv-item__what">{{ t.title }}</div>
+      <div class="cv-item__where">{{ t.venue }}{% if t.location %}, {{ t.location }}{% endif %}</div>
+    </div>
+  </div>
+{%- endif %}{% endfor %}
+</div>
