@@ -1,0 +1,14 @@
+<!-- Open links to other websites in a new tab (site-wide).
+     Same-site links, mailto:, and in-page anchors are left alone. -->
+<script>
+  (function () {
+    var links = document.querySelectorAll('a[href^="http://"], a[href^="https://"]');
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i];
+      if (a.hostname && a.hostname !== window.location.hostname) {
+        a.setAttribute("target", "_blank");
+        a.setAttribute("rel", "noopener noreferrer");
+      }
+    }
+  })();
+</script>
