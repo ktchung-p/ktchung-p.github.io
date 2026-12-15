@@ -7,13 +7,7 @@
 </style>
 <script>
   $(function () {
-    $(".page__content img, .archive img").not(".author__avatar").each(function () {
-      var $img = $(this);
-      if ($img.closest("a").length) return; /* already a link */
-      $img.wrap('<a class="figure-zoom" href="' + $img.attr("src").replace(/"/g, "&quot;") + '"' +
-                ' title="' + ($img.attr("alt") || "").replace(/"/g, "&quot;") + '"></a>');
-    });
-    $("a.figure-zoom").magnificPopup({
+    var options = {
       type: "image",
       disableOn: function () { return window.innerWidth >= 768; },
       closeOnContentClick: true,
@@ -25,6 +19,21 @@
           this.st.image.markup = this.st.image.markup.replace("mfp-figure", "mfp-figure mfp-with-anim");
         }
       }
+    };
+    /* Wrapping moves the image in the page, so wait until it has finished loading:
+       moving it mid-download can leave it partially painted. */
+    function addZoom(img) {
+      var $img = $(img);
+      if ($img.closest("a").length) return; /* already a link */
+      $img.wrap('<a class="figure-zoom" href="' + $img.attr("src").replace(/"/g, "&quot;") + '"' +
+                ' title="' + ($img.attr("alt") || "").replace(/"/g, "&quot;") + '"></a>');
+      $img.parent().magnificPopup(options);
+    }
+    $(".page__content img, .archive img").not(".author__avatar").each(function () {
+      if (this.complete && this.naturalWidth) addZoom(this);
+      else $(this).one("load", function () { addZoom(this); });
     });
+    /* links to an image already in the page source, e.g. publication thumbnails */
+    $("a.figure-zoom").not(function () { return $.data(this, "magnificPopup"); }).magnificPopup(options);
   });
 </script>
