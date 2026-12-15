@@ -387,65 +387,47 @@ a.pub__btn--slides   { @include filled-btn(#7a4fa0); }
   h2.talk-year__label { text-align: left; padding-top: 0.6em; }
 }
 
-/* Home page banner: three kinds of spin liquid in a full-width strip under the menu */
+/* Home page banner: three kinds of spin liquid in a row above the page title */
 .nets-banner {
-  border-bottom: 1px solid $lighter-gray;
-  animation: intro 0.3s both;
-  animation-delay: 0.35s;
-}
-
-.nets-banner__inner {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1.5em;
-  max-width: $x-large;
-  margin: 0 auto;
-  padding: 1em;
+  gap: 1.25em;
+  margin-bottom: 1.5em;
+  padding-bottom: 1em;
+  border-bottom: 1px solid $lighter-gray;
+  @media (max-width: 600px) { gap: 0.75em; }
 }
 
 a.nets-banner__item {
-  display: flex;
-  align-items: center;
-  gap: 1em;
   color: $text-color;
+  text-align: center;
   text-decoration: none;
 
-  img { flex: none; width: 50%; max-width: 190px; height: 175px; object-fit: contain; }
+  img {
+    display: block;
+    width: 100%;
+    height: 165px;
+    margin-bottom: 0.4em;
+    object-fit: contain;
+    @media (max-width: 600px) { height: 95px; }
+  }
   &:hover strong { color: $link-color; }
 }
 
 .nets-banner__text {
+  display: block;
   font-size: $type-size-6;
   line-height: 1.35;
 
   strong, em, span { display: block; }
-  strong { font-size: 1.3em; }
-  em { margin-bottom: 0.35em; font-style: normal; color: $gray; }
-}
+  strong { font-size: 1.2em; }
+  em { font-style: normal; color: $gray; }
 
-/* The theme fixes the sidebar where it first appears, which would leave it below the banner
-   for good: let it scroll up with the page and stick under the menu instead. */
-@media screen and (min-width: $sidebar-screen-min-width) {
-  .nets-banner + #main .sidebar {
-    position: sticky;
-    top: calc(#{$masthead-height} + 1em);
-    height: auto;
-    max-height: calc(100vh - #{$masthead-height} - 1em);
-    padding-top: 0;
+  /* phones: labels only */
+  @media (max-width: 600px) {
+    strong { font-size: 1.05em; }
+    span { display: none; }
   }
-}
-
-/* narrower screens: text under each picture; phones: labels only */
-@media (max-width: 924px) {
-  .nets-banner__inner { gap: 0.75em; }
-  a.nets-banner__item { flex-direction: column; gap: 0.5em; text-align: center; }
-  a.nets-banner__item img { width: 100%; height: 150px; }
-}
-@media (max-width: 600px) {
-  a.nets-banner__item img { height: 95px; }
-  .nets-banner__text span { display: none; }
-  .nets-banner__text strong { font-size: 1.05em; }
-  .nets-banner__text em { margin: 0; }
 }
 
 /* Home page news: the talks timeline, one compact row per item (month | label and text),
