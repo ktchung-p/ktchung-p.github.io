@@ -232,6 +232,11 @@ collections:
 
 # These settings control how pages and collections are included in the site
 defaults:
+  # Google Search Console verification file: keep it on the site, but out of the sitemap
+  - scope:
+      path: "googleb5431cfb09be5bfc.html"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
