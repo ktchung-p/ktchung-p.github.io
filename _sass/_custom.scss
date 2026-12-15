@@ -398,12 +398,14 @@ a.pub__btn--slides   { @include filled-btn(#7a4fa0); }
 
 /* ==========================================================================
    Research page: themed sections (reusing the CV's .cv-section/.cv-h),
-   a two-paragraph intro, and cards for related papers.
+   an intro with a list of core themes, captioned figures, and cards for
+   related papers.
    ========================================================================== */
 
 .research-intro p { font-size: $type-size-5; color: $dark-gray; margin-bottom: 0.8em; }
 
 p.research-aside {
+  margin-top: 2em;
   font-size: $type-size-6;
   color: $gray;
   border-left: 3px solid $lighter-gray;
@@ -412,10 +414,39 @@ p.research-aside {
   i { margin-right: 0.3em; }
 }
 
+/* core themes: question list, term on the left */
+h2.research-themes__h {
+  margin: 1.2em 0 0.4em;
+  padding: 0;
+  border: 0;
+  font-size: $type-size-5;
+}
+
+dl.research-themes {
+  margin: 0 0 1.5em;
+  font-size: 0.9em;
+
+  > div {
+    display: grid;
+    grid-template-columns: 12.5em 1fr;
+    gap: 0 1em;
+    padding: 0.45em 0;
+    border-top: 1px solid $lighter-gray;
+    &:last-child { border-bottom: 1px solid $lighter-gray; }
+  }
+  dt { margin: 0; font-size: 1em; font-weight: bold; }
+  dd { margin: 0; font-size: 1em; color: $dark-gray; }
+
+  @media (max-width: 600px) {
+    > div { grid-template-columns: 1fr; }
+  }
+}
+
 section.research-section {
   margin-top: 2em;
 
   &.research-section--spin  { --c: #7a6a9a; }
+  &.research-section--multipole { --c: #2f6f9f; }
   &.research-section--gauge { --c: #3f8a5a; }
   &.research-section--sym   { --c: #c27c1e; }
 
@@ -432,15 +463,34 @@ section.research-section {
     i { font-size: 0.6em; }
   }
 
-  /* banner figures: smaller and centered (click to enlarge) */
-  a.figure-zoom, > p > img {
+  /* captioned figures, centered (click to enlarge) */
+  figure.research-fig {
     display: block;
     max-width: 66%;
-    margin: 0.4em auto 0.8em;
+    margin: 1.2em auto 1.4em;
 
+    &.research-fig--wide { max-width: 100%; }
     @media (max-width: 600px) { max-width: 100%; }
+
+    a.figure-zoom, img { display: block; width: 100%; height: auto; margin: 0; }
+
+    /* several separate panels in a row, each with a title; stacked on phones */
+    .research-fig__panels {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1em 1.25em;
+      align-items: start;
+      @media (max-width: 600px) { grid-template-columns: minmax(0, 18em); justify-content: center; }
+    }
+    .research-fig__title {
+      margin: 0 0 0.6em;
+      text-align: center;
+      font-weight: bold;
+      line-height: 1.3;
+      span { font-weight: normal; color: $gray; }
+    }
+    figcaption { margin-top: 0.5em; font-size: $type-size-6; line-height: 1.45; color: $dark-gray; }
   }
-  a.figure-zoom img { width: 100%; height: auto; }
 }
 
 .paper-cards {
