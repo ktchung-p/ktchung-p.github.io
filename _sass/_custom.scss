@@ -315,6 +315,20 @@ article.talk {
   .pub__links { margin-bottom: 0; }
 }
 
+/* Highlighted entries (invited talks, tutorials, awards): a faint panel.
+   The panel extends 0.75em left of the text, so the timeline dot is
+   shifted right by the same amount to stay on the line. */
+article.talk.talk--highlight {
+  margin: 0.35em 0;
+  margin-left: -0.75em;
+  padding-left: 0.75em;
+  padding-right: 0.75em;
+  background: #f3f4f6;
+  border-radius: 4px;
+
+  &::before { left: calc(-1.25em - 6px + 0.75em); }
+}
+
 .talk__type {
   display: inline-block;
   margin-right: 0.4em;

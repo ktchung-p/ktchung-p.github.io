@@ -1,6 +1,9 @@
 {%- comment -%} One entry on the talks page. {%- endcomment -%}
 {% include base_path %}
-<article class="talk" id="{{ post.slug }}">
+{%- comment -%} Highlight invited talks, tutorials, and anything with an award. {%- endcomment -%}
+{% assign highlight = false %}
+{% if post.type == "Invited talk" or post.type == "Tutorial" or post.award %}{% assign highlight = true %}{% endif %}
+<article class="talk{% if highlight %} talk--highlight{% endif %}" id="{{ post.slug }}">
   <h3 class="pub__title">{{ post.title }}</h3>
   <p class="pub__venue"><span class="talk__type talk__type--{{ post.type | slugify }}">{{ post.type }}</span> {% if post.venue %}{{ post.venue }}{% endif %}{% if post.location %}, {{ post.location }}{% endif %}{% if post.date_precision == 'month' %} · {{ post.date | date: "%B %Y" }}{% elsif post.date_precision != 'year' %} · {{ post.date | date: "%B %-d, %Y" }}{% endif %}</p>
   {% if post.award %}<p class="talk__award">{{ post.award }}</p>{% endif %}
