@@ -1,0 +1,21 @@
+{%- comment -%}
+  Compact cards for related papers on the Research page.
+  Pass papers="slug1,slug2,..." (publication filenames without .md), in display order.
+{%- endcomment -%}
+{% include base_path %}
+{% assign slugs = include.papers | split: "," %}
+<div class="paper-cards">
+{%- for s in slugs %}
+  {%- assign slug = s | strip -%}
+  {%- assign p = site.publications | where: "slug", slug | first -%}
+  {%- if p %}
+  <a class="paper-card" href="{{ base_path }}{{ p.url }}">
+    {%- if p.thumbnail or p.image %}<img src="{{ base_path }}{{ p.thumbnail | default: p.image }}" alt="" loading="lazy">{% endif %}
+    <span class="paper-card__text">
+      <span class="paper-card__title">{{ p.title }}</span>
+      <span class="paper-card__venue{% if p.category == 'preprints' %} paper-card__venue--preprint{% endif %}">{% if p.category == 'preprints' %}Preprint, {% endif %}{{ p.venue }}</span>
+    </span>
+  </a>
+  {%- endif %}
+{%- endfor %}
+</div>

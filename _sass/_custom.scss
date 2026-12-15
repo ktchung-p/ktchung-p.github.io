@@ -395,3 +395,86 @@ a.pub__btn--slides   { @include filled-btn(#7a4fa0); }
   section.talk-year { grid-template-columns: 1fr; }
   h2.talk-year__label { text-align: left; padding-top: 0.6em; }
 }
+
+/* ==========================================================================
+   Research page: themed sections (reusing the CV's .cv-section/.cv-h),
+   a two-paragraph intro, and cards for related papers.
+   ========================================================================== */
+
+.research-intro p { font-size: $type-size-5; color: $dark-gray; margin-bottom: 0.8em; }
+
+p.research-aside {
+  font-size: $type-size-6;
+  color: $gray;
+  border-left: 3px solid $lighter-gray;
+  padding-left: 0.8em;
+
+  i { margin-right: 0.3em; }
+}
+
+section.research-section {
+  margin-top: 2em;
+
+  &.research-section--spin  { --c: #7a6a9a; }
+  &.research-section--gauge { --c: #3f8a5a; }
+  &.research-section--sym   { --c: #c27c1e; }
+
+  > p { font-size: $type-size-5; }
+  h3.cv-subhead { margin-top: 1em; }
+
+  /* larger section titles than on the CV, in sentence case */
+  h2.cv-h {
+    font-size: $type-size-4;
+    text-transform: none;
+    letter-spacing: 0;
+    padding-bottom: 0.35em;
+    margin-bottom: 0.6em;
+    i { font-size: 0.6em; }
+  }
+
+  /* banner figures: smaller and centered (click to enlarge) */
+  a.figure-zoom, > p > img {
+    display: block;
+    max-width: 66%;
+    margin: 0.4em auto 0.8em;
+
+    @media (max-width: 600px) { max-width: 100%; }
+  }
+  a.figure-zoom img { width: 100%; height: auto; }
+}
+
+.paper-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17em, 1fr));
+  gap: 0.6em;
+  margin: 0.4em 0 0.5em;
+}
+
+a.paper-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+  padding: 0.5em;
+  border: 1px solid $lighter-gray;
+  border-left: 3px solid var(--c);
+  border-radius: 6px;
+  color: $text-color;
+  text-decoration: none;
+  transition: background 0.15s, border-color 0.15s;
+
+  &:hover { background: #f6f7f8; border-color: var(--c); }
+
+  img {
+    flex: 0 0 auto;
+    width: 64px;
+    height: 48px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 3px;
+  }
+}
+
+.paper-card__text { display: flex; flex-direction: column; min-width: 0; }
+.paper-card__title { font-size: $type-size-6; font-weight: bold; line-height: 1.3; }
+.paper-card__venue { font-size: $type-size-7; color: $gray; margin-top: 0.15em; }
+.paper-card__venue--preprint { color: #c27c1e; }

@@ -4,16 +4,21 @@ title: "Research"
 author_profile: true
 ---
 
+<div class="research-intro" markdown="1">
+
 My research ranges from frustrated magnetism to lattice gauge theory and generalized symmetries.
 On the frustrated magnetism side my current research efforts focus on the construction, classification, and realization of exotic spin liquids and topological orders exhibiting fractonic behavior, where excitations have constrained mobility due to carrying non-trivial crystalline symmetry multipoles.
 On the generalized symmetries side I study both modulated symmetries, where internal and spatial symmetries mix together, and non-invertible symmetries described by fusion categories rather than groups: how they can be broken and how they organize the excitation spectrum.
+
 Lattice gauge theory serves as a bridge between the two ends of my research, from the realm of spin liquidity to the realm of theoretical models harboring generalized symmetries.
 At both ends of this research spectrum I am collaborating with experimental groups to find material (rare earth magnets) and synthetic platforms (such as Rydberg quantum simulators) where these exotic theoretical predictions can be observed and directly manipulated.
 
-You'll note I am a big fan of making nice 3D figures (which I make using Mathematica); you'll find lots more on my [publications page](/publications/) and in my papers.
+</div>
 
-Spin liquids and frustrated magnetism
-=====
+<p class="research-aside"><i class="fas fa-cube" aria-hidden="true"></i> You'll note I am a big fan of making nice 3D figures (which I make using Mathematica); you'll find lots more on my <a href="/publications/">publications page</a> and in my papers.</p>
+
+<section class="cv-section research-section research-section--spin" markdown="1">
+<h2 class="cv-h"><i class="fas fa-cubes" aria-hidden="true"></i>Spin liquids and fractons</h2>
 
 ![depiction of a 1-form and 2-form spin liquid](https://ktchung-p.github.io/images/spin_liquids.png)
 
@@ -24,16 +29,13 @@ These are depicted in the image above.
 In spin ice, spins organize themselves into strings, and excitations are point defects appearing at the ends of open strings.
 In a 2-form spin liquid like the spin vorticity model I introduced, the spins organize into membranes, and excitations are line defects appearing on the edges of open membranes.
 
-**Related papers:**
-[Fracton spin liquid in octochlore magnets](/publications/2026-octochlore/) ·
-[Potts order in spin vorticity models](/publications/2026-Potts-heights-SVM/) ·
-[Frustrated quadrupoles on the pyrochlore lattice](/publications/2025-quadrupoles/) (PRX 2026) ·
-[Mapping the phase diagram of a frustrated magnet](/publications/2024-phase_diagram/) (PRB 2026) ·
-[2-form U(1) spin liquids](/publications/2024-2-form-spin-liquids/) (PRB 2025) ·
-[Flat bands and polarized neutron scattering in spin ice](/publications/2022-Polarized_Neutron_Flat_Bands/) (PRL 2022)
+<h3 class="cv-subhead">Related papers</h3>
+{% include research-papers.html papers="2026-octochlore,2026-Potts-heights-SVM,2025-quadrupoles,2024-phase_diagram,2024-2-form-spin-liquids,2022-Polarized_Neutron_Flat_Bands" %}
 
-Lattice gauge theory and Higgs phases
-=====
+</section>
+
+<section class="cv-section research-section research-section--gauge" markdown="1">
+<h2 class="cv-h"><i class="fas fa-project-diagram" aria-hidden="true"></i>Emergent gauge theories</h2>
 
 ![phase diagram of the Abelian Higgs model](https://ktchung-p.github.io/images/Higgs_figures.png)
 
@@ -42,12 +44,13 @@ This work has thus far culminated in the demonstration that Higgs phases exhibit
 The figure above illustrates the phase diagram of the Abelian-Higgs model, which we showed exhibits boundary symmetry breaking in the Higgs phase.
 The right-most panel demonstrates how the same mechanism works for higher-form gauge theories.
 
-**Related papers:**
-[Higgs phases and boundary criticality](/publications/2024-Higgs_Boundaries/) (SciPost Phys. 2025) ·
-[Coulomb flux tube on the lattice](/publications/2017-Coulomb-Flux-Tube/) (PRD 2017)
+<h3 class="cv-subhead">Related papers</h3>
+{% include research-papers.html papers="2024-Higgs_Boundaries,2017-Coulomb-Flux-Tube" %}
 
-Generalized symmetries
-=====
+</section>
+
+<section class="cv-section research-section research-section--sym" markdown="1">
+<h2 class="cv-h"><i class="fas fa-shapes" aria-hidden="true"></i>Generalized symmetries</h2>
 
 ![local order parameter, entanglement spectrum, and string order parameter. Image Credit: Umberto Borla](https://ktchung-p.github.io/images/non-inv-sym-breaking.png)
 
@@ -55,5 +58,7 @@ Currently I am very interested in non-invertible symmetries and their spontaneou
 In [our recent PRL](https://journals.aps.org/prl/abstract/10.1103/ng8b-sdt4) we showed that when a non-invertible Rep($$G$$) symmetry is spontaneously broken, different ground states have inequivalent entanglement patterns, so the broken phase blends local and non-local orders.
 The figure above shows the local order parameter, the entanglement spectrum, and the string order parameter in this phase.
 
-**Related papers:**
-[Spontaneously broken non-invertible symmetries in transverse-field Ising qudit chains](/publications/2025-Non-Inv-Sym_Breaking/) (PRL 2026)
+<h3 class="cv-subhead">Related papers</h3>
+{% include research-papers.html papers="2025-Non-Inv-Sym_Breaking" %}
+
+</section>
