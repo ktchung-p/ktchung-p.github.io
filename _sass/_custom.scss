@@ -246,17 +246,29 @@ a.pub__btn {
   &:hover { border-color: $link-color; color: $link-color; }
 }
 
+/* Summary toggle: a gray outlined pill that matches the link buttons. */
 details.pub__summary {
   font-size: $type-size-6;
 
   summary {
+    display: inline-block;
+    list-style: none;
     cursor: pointer;
-    color: $link-color;
-    font-size: $type-size-7;
+    padding: 0.2em 0.85em;
+    border: 1.5px solid $light-gray;
+    border-radius: 999px;
+    color: $dark-gray;
     font-weight: bold;
+    user-select: none;
+    transition: background 0.15s, border-color 0.15s;
+
+    &::-webkit-details-marker { display: none; }
+    &:hover { border-color: $dark-gray; background: #f3f4f6; }
+    i { margin-right: 0.25em; font-size: 0.8em; transition: transform 0.15s; }
   }
 
-  p { margin: 0.5em 0 0; }
+  &[open] summary i { transform: rotate(90deg); }
+  p { margin: 0.6em 0 0; }
 }
 
 figure.pub__figure {
@@ -372,6 +384,9 @@ article.talk:has(.talk__type--invited-talk)::before { background: #b5475d; }
 /* Colored talk buttons: one color per link type */
 
 a.pub__btn--video    { @include filled-btn(#c4302b); }
+a.pub__btn--journal  { @include filled-btn(#2f6f9f); }
+a.pub__btn--arxiv    { @include filled-btn(#b31b1b); }
+a.pub__btn--code     { @include filled-btn(#333a40); }
 a.pub__btn--abstract { @include filled-btn(#2f6f9f); }
 a.pub__btn--poster   { @include filled-btn(#3f8a5a); }
 a.pub__btn--slides   { @include filled-btn(#7a4fa0); }
