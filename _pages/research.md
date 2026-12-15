@@ -22,7 +22,7 @@ Alongside these theoretical investigations, I collaborate with experimental grou
   <div><dt>Realization and detection</dt><dd>How can these phenomena be realized and identified in physical systems?</dd></div>
 </dl>
 
-<section class="cv-section research-section research-section--spin" markdown="1">
+<section id="spin-liquids" class="cv-section research-section research-section--spin" markdown="1">
 <h2 class="cv-h"><i class="fas fa-cubes" aria-hidden="true"></i>Spin liquids and emergent gauge theories</h2>
 
 My research on frustrated magnetism began with the study of rare-earth pyrochlore magnets, particularly quantum spin ice and the use of polarized neutron scattering to probe spin liquidity.
@@ -55,23 +55,30 @@ In the spin vorticity models, for example, we found that [entropy-driven order p
 
 </section>
 
-<section class="cv-section research-section research-section--multipole" markdown="1">
+<section id="multipolar-constraints" class="cv-section research-section research-section--multipole" markdown="1">
 <h2 class="cv-h"><i class="fas fa-cube" aria-hidden="true"></i>Multipolar constraints and unconventional Gauss laws</h2>
 
 One of the central ideas I have been developing is the use of multipolar constraints to systematically construct and understand generalized spin liquids.
 
-In geometrically frustrated magnets, the microscopic spin degrees of freedom on local clusters can be decomposed into modes transforming under irreducible representations of the point group.
+In geometrically frustrated magnets, the microscopic spin degrees of freedom on local clusters can be decomposed into [modes transforming under irreducible representations of the point group](/publications/2024-phase_diagram/), each corresponding to a multipole moment of the cluster.
 Interactions that suppress selected modes impose local constraints on the spin configurations.
 In the continuum limit, the symmetry and multipolar character of these constraints determine the form of the emergent Gauss laws.
+
+<figure class="research-fig research-fig--wide">
+  <img src="/images/multipole-irreps.png" alt="Ground states of a single tetrahedron for each irreducible representation, with the corresponding multipole moment below each">
+  <figcaption><strong>Each symmetry mode of a tetrahedron is a multipole.</strong> Top: spin configurations on a single tetrahedron of the pyrochlore lattice, labeled by irreducible representations of its point group. Bottom: the corresponding multipole moments: monopole (a), quadrupoles (b, c, f), toroidal dipole (d), and dipole (e). For easy-axis spins, suppressing the monopole gives the ice rule of spin ice.</figcaption>
+</figure>
+
+This provides a route beyond the conventional divergence-free constraint of spin ice, to higher-rank gauge structures and unconventional forms of spin liquidity.
+It connects crystalline symmetries to emergent conservation laws, the mobility of fractionalized excitations, and characteristic signatures in spin correlation functions.
+We have used it to construct a [fracton spin liquid](/publications/2026-octochlore/) whose excitations carry quadrupole moments and move only along lines.
 
 <figure class="research-fig research-fig--wide">
   <img src="https://ktchung-p.github.io/images/octochlore.png" alt="Octochlore crystal structures, the phase diagram of octochlore Ising magnets, and a cage-net spin flip of the fracton spin liquid">
   <figcaption><strong>A fracton spin liquid on the octochlore lattice.</strong> Left: two families of compounds in which magnetic ions (R) form corner-sharing octahedra. Center: phase diagram of the Ising model, with spin ice and a fracton spin liquid at opposite ends of a frustrated-chains phase. Right: a “cage-net” of spins that can be flipped at no energy cost in the fracton spin liquid.</figcaption>
 </figure>
 
-This provides a route beyond the conventional divergence-free constraint of spin ice, to higher-rank gauge structures and unconventional forms of spin liquidity.
-It connects crystalline symmetries to emergent conservation laws, the mobility of fractionalized excitations, and characteristic signatures in spin correlation functions.
-We have used it to construct a [fracton spin liquid](/publications/2026-octochlore/) whose excitations carry quadrupole moments and move only along lines, and a [rank-3 tensor spin liquid](/publications/2025-quadrupoles/) of frustrated quadrupoles.
+The same approach applied to frustrated quadrupoles gives a [rank-3 tensor spin liquid](/publications/2025-quadrupoles/).
 
 <figure class="research-fig">
   <img src="https://ktchung-p.github.io/images/6-fold-pinch.png" alt="A six-fold pinch point in the quadrupolar structure factor">
@@ -85,7 +92,7 @@ I am interested in developing this approach into a systematic framework for desi
 
 </section>
 
-<section class="cv-section research-section research-section--gauge" markdown="1">
+<section id="gauge-theories" class="cv-section research-section research-section--gauge" markdown="1">
 <h2 class="cv-h"><i class="fas fa-project-diagram" aria-hidden="true"></i>Lattice gauge theories and Higgs phases</h2>
 
 Complementing my work on emergent gauge theories, I study more fundamental questions concerning the phase structure of lattice gauge theories and their interplay with symmetry.
@@ -105,7 +112,7 @@ I am interested in how insights from lattice gauge theory can inform our underst
 
 </section>
 
-<section class="cv-section research-section research-section--sym" markdown="1">
+<section id="generalized-symmetries" class="cv-section research-section research-section--sym" markdown="1">
 <h2 class="cv-h"><i class="fas fa-shapes" aria-hidden="true"></i>Generalized symmetries and many-body physics</h2>
 
 A newer direction of my research concerns generalized symmetries, particularly modulated symmetries, which intertwine internal and spatial transformations, and non-invertible symmetries, which extend the conventional group-based notion of symmetry.

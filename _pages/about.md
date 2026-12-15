@@ -10,13 +10,12 @@ redirect_from:
 I'm Kai, a theoretical condensed matter physicist and the Carl and Lillian Illig Postdoctoral Fellow at the [Smalley-Curl Institute](https://sci.rice.edu/people/postdoctoral-fellows), Rice University.
 Before Rice, I was a postdoc at the Max Planck Institute for the Physics of Complex Systems (MPI-PKS) in Dresden, and I did my Ph.D. at the University of Waterloo.
 
-My research focuses on the emergence of unconventional phases of matter in interacting many-body systems, particularly spin liquids and fractons in frustrated magnets, lattice gauge theories and their Higgs phases, and generalized symmetries. The questions that drive my work are:
+My research focuses on the emergence of unconventional phases of matter in interacting many-body systems, and on how they can be realized in magnetic materials and synthetic quantum systems. My main research areas are:
 
-- **Emergence:** How do unconventional gauge structures emerge from microscopic degrees of freedom?
-- **Construction:** How can we systematically construct models realizing exotic phases of matter?
-- **Stability:** Under what conditions do these phases survive fluctuations and microscopic perturbations?
-- **Symmetry:** How does symmetry constrain the nature of phases, correlations, and excitations?
-- **Realization and detection:** How can these phenomena be realized and identified in magnetic materials and synthetic quantum systems?
+- **[Spin liquids and emergent gauge theories](/research/#spin-liquids):** the construction, classification, and stability of unconventional spin liquids, including higher-form and fracton spin liquids.
+- **[Multipolar constraints and unconventional Gauss laws](/research/#multipolar-constraints):** a symmetry-based route to designing frustrated magnets with higher-rank gauge structures.
+- **[Lattice gauge theories and Higgs phases](/research/#gauge-theories):** the phase structure of lattice gauge theories, and symmetry breaking at the boundaries of Higgs phases.
+- **[Generalized symmetries and many-body physics](/research/#generalized-symmetries):** the consequences of modulated and non-invertible symmetries for ground states, excitations, and dynamics.
 
 Read more on my [research page](/research/), or see my [publications](/publications/) and [CV](/cv/).
 

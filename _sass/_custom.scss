@@ -444,6 +444,7 @@ dl.research-themes {
 
 section.research-section {
   margin-top: 2em;
+  scroll-margin-top: 5em; /* clear the fixed header when linked to from the home page */
 
   &.research-section--spin  { --c: #7a6a9a; }
   &.research-section--multipole { --c: #2f6f9f; }
