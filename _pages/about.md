@@ -2,27 +2,30 @@
 permalink: /
 title: "Kristian Tyn Kai Chung"
 author_profile: true
+heading: "I'm Kai, a theoretical condensed matter physicist."
 banner: nets-banner.html
+wide: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I'm Kai, a theoretical condensed matter physicist and the Carl and Lillian Illig Postdoctoral Fellow at the [Smalley-Curl Institute](https://sci.rice.edu/people/postdoctoral-fellows), Rice University.
+<p class="home-lead">I study how unconventional phases of matter emerge in interacting many-body systems, with a particular emphasis on frustrated magnetism, spin liquids, and emergent gauge theories.</p>
+
+I am the Carl and Lillian Illig Postdoctoral Fellow at the [Smalley-Curl Institute](https://sci.rice.edu/people/postdoctoral-fellows), Rice University.
 Before Rice, I was a postdoc at the Max Planck Institute for the Physics of Complex Systems (MPI-PKS) in Dresden, and I did my Ph.D. at the University of Waterloo.
 
-My research focuses on the emergence of unconventional phases of matter in interacting many-body systems. My main research areas are:
+<div class="home-h"><h2>Research</h2><a href="/research/">More about my research</a></div>
 
-- **[Spin liquids and emergent gauge theories](/research/#spin-liquids):** the construction, classification, and stability of unconventional spin liquids, including higher-form and fracton spin liquids.
-- **[Multipolar constraints and unconventional Gauss laws](/research/#multipolar-constraints):** a symmetry-based route to designing frustrated magnets with higher-rank gauge structures.
-- **[Generalized symmetries and many-body physics](/research/#generalized-symmetries):** the consequences of modulated and non-invertible symmetries for ground states, excitations, and dynamics.
-- **[Experimental realizations of exotic phases](/research/#experimental-realizations):** where these phases could be found in magnetic materials and synthetic quantum platforms, and how to identify them.
-- **[Lattice gauge theories and Higgs phases](/research/#gauge-theories):** the phase structure of lattice gauge theories, and symmetry breaking at the boundaries of Higgs phases.
+{% include research-tiles.html %}
 
-Read more on my [research page](/research/), or see my [publications](/publications/) and [CV](/cv/).
+<div class="home-h"><h2>Selected papers</h2><a href="/publications/">All publications</a></div>
 
-News
-=====
+<div class="home-papers">
+{% include research-papers.html papers="2025-quadrupoles,2025-Non-Inv-Sym_Breaking,2024-2-form-spin-liquids" %}
+</div>
+
+<div class="home-h"><h2>News</h2></div>
 
 <div class="news-timeline">
 {% assign news = site.data.news | slice: 0, 6 %}
@@ -43,7 +46,6 @@ News
 {% endfor %}
 </div>
 
-Outside physics
-=====
+<div class="home-h"><h2>Outside physics</h2></div>
 
 I hail from sunny California, completed my Ph.D. in Ontario, Canada, and did my first postdoc in Dresden, Germany. In my free time I'm a big fan of camping in the great outdoors.
