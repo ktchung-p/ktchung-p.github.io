@@ -32,7 +32,7 @@ Alongside these theoretical investigations, I am interested in the realization o
 <section id="spin-liquids" class="cv-section research-section research-section--spin" markdown="1">
 <details markdown="1">
 <summary>
-<h2 class="cv-h"><i class="fas fa-cubes" aria-hidden="true"></i>Spin liquids and emergent gauge theories</h2>
+<h2 class="cv-h">{% include topic-icon.html topic="spin" %}Spin liquids and emergent gauge theories</h2>
 <span class="research-section__teaser">Constructing, classifying, and testing the stability of unconventional spin liquids, including higher-form and fracton spin liquids.</span>
 </summary>
 
@@ -70,7 +70,7 @@ In the spin vorticity models, for example, we found that [entropy-driven order p
 <section id="multipolar-constraints" class="cv-section research-section research-section--multipole" markdown="1">
 <details markdown="1">
 <summary>
-<h2 class="cv-h"><i class="fas fa-cube" aria-hidden="true"></i>Multipolar constraints and unconventional Gauss laws</h2>
+<h2 class="cv-h">{% include topic-icon.html topic="multipole" %}Multipolar constraints and unconventional Gauss laws</h2>
 <span class="research-section__teaser">A symmetry-based route to designing frustrated magnets with higher-rank gauge structures.</span>
 </summary>
 
@@ -105,7 +105,7 @@ I am interested in developing this approach into a systematic framework for desi
 <section id="generalized-symmetries" class="cv-section research-section research-section--sym" markdown="1">
 <details markdown="1">
 <summary>
-<h2 class="cv-h"><i class="fas fa-shapes" aria-hidden="true"></i>Generalized symmetries and many-body physics</h2>
+<h2 class="cv-h">{% include topic-icon.html topic="sym" %}Generalized symmetries and many-body physics</h2>
 <span class="research-section__teaser">The consequences of modulated and non-invertible symmetries for ground states, excitations, and dynamics.</span>
 </summary>
 
@@ -129,7 +129,7 @@ I am interested in exploring the implications of generalized symmetries beyond g
 <section id="experimental-realizations" class="cv-section research-section research-section--expt" markdown="1">
 <details markdown="1">
 <summary>
-<h2 class="cv-h"><i class="fas fa-flask" aria-hidden="true"></i>Experimental realizations of exotic phases</h2>
+<h2 class="cv-h">{% include topic-icon.html topic="expt" %}Experimental realizations of exotic phases</h2>
 <span class="research-section__teaser">Where these phases could be found in magnetic materials and synthetic quantum platforms, and how to identify them.</span>
 </summary>
 
@@ -157,7 +157,7 @@ Synthetic quantum platforms offer a complementary route, in which model Hamilton
 <section id="gauge-theories" class="cv-section research-section research-section--gauge" markdown="1">
 <details markdown="1">
 <summary>
-<h2 class="cv-h"><i class="fas fa-project-diagram" aria-hidden="true"></i>Lattice gauge theories and Higgs phases</h2>
+<h2 class="cv-h">{% include topic-icon.html topic="gauge" %}Lattice gauge theories and Higgs phases</h2>
 <span class="research-section__teaser">The phase structure of lattice gauge theories, and symmetry breaking at the boundaries of Higgs phases.</span>
 </summary>
 
