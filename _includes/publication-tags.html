@@ -1,0 +1,6 @@
+{%- comment -%} Topic tags of a publication, linking to the filtered list. Pass pub=post (list) or pub=page (paper page). {%- endcomment -%}
+{%- if include.pub.tags.size > 0 -%}
+<p class="pub__tags">
+  {%- for tag in include.pub.tags %}<a class="pub-tag pub-tag--{{ tag | slugify }}" href="{{ base_path }}/publications/?tag={{ tag | slugify }}" data-tag="{{ tag | slugify }}">{{ tag }}</a> {% endfor -%}
+</p>
+{%- endif -%}

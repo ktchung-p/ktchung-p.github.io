@@ -262,6 +262,72 @@ details.pub__summary {
   p { margin: 0.6em 0 0; }
 }
 
+/* Topic tags: soft tinted pills, so they read differently from the outlined link buttons.
+   Colors match the Research page where a tag has a section there; new tags are gray until added. */
+$pub-tag-colors: (
+  "frustrated-magnetism": #2a8c8c,
+  "spin-liquids": #7a6a9a,
+  "lattice-gauge-theory": #3f8a5a,
+  "higher-form": #8a6d3b,
+  "multipoles": #2f6f9f,
+  "generalized-symmetries": #c27c1e,
+  "flat-bands": #5b6b7a,
+  "materials": #b5475d
+);
+
+@mixin pub-tag($c) {
+  background: mix($c, #fff, 13%);
+  color: mix($c, #000, 82%);
+
+  &:hover, &:focus { background: mix($c, #fff, 28%); }
+  &[aria-pressed="true"], &.is-active { background: $c; color: #fff; }
+}
+
+.pub-tag {
+  display: inline-block;
+  padding: 0.15em 0.7em;
+  border: 0;
+  border-radius: 1em;
+  font-family: inherit;
+  font-size: $type-size-7;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  @include pub-tag($dark-gray);
+
+  span { margin-left: 0.2em; font-weight: normal; opacity: 0.75; }
+}
+
+@each $name, $c in $pub-tag-colors {
+  .pub-tag--#{$name} { @include pub-tag($c); }
+}
+
+.pub__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35em;
+  margin: 0.45em 0 0.55em;
+}
+
+.archive .pub__tags a.pub-tag, .page .pub__tags a.pub-tag { text-decoration: none; }
+
+.pub-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45em;
+  margin-top: 1em;
+
+  .pub-tag { padding: 0.25em 0.85em; }
+}
+
+.pub-filter__status { flex-basis: 100%; font-size: $type-size-7; color: $gray; }
+.pub-filter__status:empty { display: none; }
+
+.pub-filter[hidden], .pub-list[hidden], article.pub[hidden] { display: none; }
+
 figure.pub__figure {
   margin: 1.5em 0;
 

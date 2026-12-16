@@ -11,6 +11,7 @@ venue: 'Physical Review B 114, 084416 (2026)'
 paperurl: 'https://journals.aps.org/prb/abstract/10.1103/h7x2-l1z8'
 #citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
 arxiv: '2411.03429'
+tags: [Frustrated magnetism, Multipoles, Flat bands]
 image: '/images/2024-phase-diagram-pyro.png'
 thumbnail: '/images/thumbs/2024-phase-diagram-pyro.png'
 image_alt: 'a map of the phase diagram'

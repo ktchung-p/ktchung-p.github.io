@@ -11,6 +11,7 @@ venue: 'Physical Review D 96, 034512 (2017)'
 paperurl: 'https://journals.aps.org/prd/abstract/10.1103/PhysRevD.96.034512'
 #citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
 arxiv: '1704.08995'
+tags: [Lattice gauge theory]
 image: '/images/coulomb-flux-tube.png'
 thumbnail: '/images/thumbs/coulomb-flux-tube.png'
 image_alt: 'picture of the Coulomb flux tube'

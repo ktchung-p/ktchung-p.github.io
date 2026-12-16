@@ -1,0 +1,82 @@
+{%- comment -%}
+  Tag filter for the publications page. The buttons are built from the `tags` of the papers, most
+  common first. The chosen tag is kept in the address (?tag=...), so a filtered list can be linked.
+{%- endcomment -%}
+{%- assign all_tags = site.publications | map: "tags" | join: "," | split: "," -%}
+{%- assign tag_names = all_tags | uniq -%}
+{%- capture ranked -%}
+  {%- for name in tag_names -%}
+    {%- assign n = 0 -%}
+    {%- for t in all_tags -%}{%- if t == name -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
+    {{ 1000 | minus: n }}|{{ name }}|{{ n }}{%- unless forloop.last -%},{%- endunless -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign ranked = ranked | split: "," | sort -%}
+<div class="pub-filter" role="group" aria-label="Filter publications by topic" hidden>
+  <button type="button" class="pub-tag pub-tag--all" data-tag="" aria-pressed="true">All <span>{{ site.publications.size }}</span></button>
+  {% for item in ranked %}{% assign parts = item | split: "|" %}<button type="button" class="pub-tag pub-tag--{{ parts[1] | slugify }}" data-tag="{{ parts[1] | slugify }}" aria-pressed="false">{{ parts[1] }} <span>{{ parts[2] }}</span></button>
+  {% endfor %}
+  <span class="pub-filter__status" role="status"></span>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var bar = document.querySelector(".pub-filter");
+  var status = bar.querySelector(".pub-filter__status");
+  var buttons = bar.querySelectorAll("button");
+  var papers = document.querySelectorAll("article.pub");
+  var groups = document.querySelectorAll(".pub-list");
+
+  function each(list, f) { Array.prototype.forEach.call(list, f); }
+
+  function show(tag) {
+    var count = 0, label = "";
+    each(buttons, function (b) {
+      var on = b.getAttribute("data-tag") === tag;
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      if (on) label = b.firstChild.textContent.trim();
+    });
+    each(papers, function (p) {
+      p.hidden = tag !== "" && !p.querySelector('.pub-tag[data-tag="' + tag + '"]');
+      if (!p.hidden) count++;
+    });
+    each(document.querySelectorAll(".pub .pub-tag"), function (a) {
+      a.classList.toggle("is-active", tag !== "" && a.getAttribute("data-tag") === tag);
+    });
+    /* hide a heading when none of its papers match */
+    each(groups, function (g) { g.hidden = !g.querySelector("article.pub:not([hidden])"); });
+    status.textContent = tag === "" ? "" : "Showing " + count + " of " + papers.length + " papers: " + label;
+  }
+
+  function tagFromAddress() {
+    var m = /[?&]tag=([a-z0-9-]+)/.exec(window.location.search);
+    return m && bar.querySelector('button[data-tag="' + m[1] + '"]') ? m[1] : "";
+  }
+
+  function choose(tag) {
+    window.history.pushState(null, "", window.location.pathname + (tag ? "?tag=" + tag : ""));
+    show(tag);
+  }
+
+  each(buttons, function (b) {
+    b.addEventListener("click", function () {
+      /* a second click on the active tag clears the filter */
+      choose(b.getAttribute("aria-pressed") === "true" ? "" : b.getAttribute("data-tag"));
+    });
+  });
+  each(document.querySelectorAll(".pub .pub-tag"), function (a) {
+    a.addEventListener("click", function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return; /* let it open in a new tab */
+      e.preventDefault();
+      choose(a.classList.contains("is-active") ? "" : a.getAttribute("data-tag"));
+      /* the list just got shorter: bring its top back into view */
+      var top = bar.getBoundingClientRect().top;
+      if (top < 80) window.scrollBy(0, top - 90);
+    });
+  });
+  window.addEventListener("popstate", function () { show(tagFromAddress()); });
+
+  bar.hidden = false;
+  show(tagFromAddress());
+});
+</script>

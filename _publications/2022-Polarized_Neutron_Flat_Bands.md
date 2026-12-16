@@ -11,6 +11,7 @@ venue: 'Physical Review Letters 128, 107201 (2022)'
 paperurl: 'https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.128.107201'
 #citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
 arxiv: '2108.07816'
+tags: [Frustrated magnetism, Spin liquids, Flat bands, Materials]
 image: '/images/NSF_figures.png'
 thumbnail: '/images/thumbs/NSF_figures.png'
 image_alt: 'Polarized neutron scattering cross sections of spin ice: simulation, theory, and experiment'

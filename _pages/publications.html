@@ -11,6 +11,8 @@ author_profile: true
 
 {% include base_path %}
 
+{% include publication-filter.html %}
+
 <!-- New style rendering if publication categories are defined -->
 {% if site.publication_category %}
   {% for category in site.publication_category  %}
@@ -20,11 +22,13 @@ author_profile: true
         {% continue %}
       {% endif %}
       {% unless title_shown %}
+        <section class="pub-list">
         <h2 class="pub__group">{{ category[1].title }}</h2>
         {% assign title_shown = true %}
       {% endunless %}
       {% include publication-entry.html %}
     {% endfor %}
+    {% if title_shown %}</section>{% endif %}
   {% endfor %}
 {% else %}
   {% for post in site.publications reversed %}

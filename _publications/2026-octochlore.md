@@ -7,6 +7,7 @@ date: 2026-03-12
 venue: 'arXiv:2603.12313'
 paperurl: 'https://doi.org/10.48550/arXiv.2603.12313'
 arxiv: '2603.12313'
+tags: [Frustrated magnetism, Spin liquids, Multipoles, Materials]
 image: '/images/octochlore.png'
 thumbnail: '/images/thumbs/octochlore.png'
 image_alt: 'Crystal structures of octochlore compounds, phase diagram of octochlore Ising magnets, and a cage-net'

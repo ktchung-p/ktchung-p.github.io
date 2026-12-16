@@ -11,6 +11,7 @@ venue: 'SciPost Physics 19, 105 (2025)'
 paperurl: 'https://scipost.org/SciPostPhys.19.4.105'
 #citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
 arxiv: '2404.17001'
+tags: [Lattice gauge theory, Higher-form, Generalized symmetries]
 image: '/images/Higgs_figures.png'
 thumbnail: '/images/thumbs/Higgs_figures.png'
 image_alt: 'phase diagram of the Abelian Higgs model'

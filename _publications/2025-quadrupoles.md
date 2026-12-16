@@ -7,6 +7,7 @@ date: 2026-09-11
 venue: 'Physical Review X 16, 031065 (2026)'
 paperurl: 'https://doi.org/10.1103/vl1q-p27w'
 arxiv: '2506.19908'
+tags: [Frustrated magnetism, Spin liquids, Multipoles, Materials]
 image: '/images/6-fold-pinch.png'
 thumbnail: '/images/thumbs/6-fold-pinch.png'
 image_alt: 'a 6-fold pinch point'

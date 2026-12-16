@@ -11,6 +11,7 @@ venue: 'Physical Review B 111, 064417 (2025)'
 paperurl: 'https://doi.org/10.1103/PhysRevB.111.064417'
 #citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
 arxiv: '2310.17607'
+tags: [Frustrated magnetism, Spin liquids, Higher-form, Lattice gauge theory]
 image: '/images/2-form-figures.png'
 thumbnail: '/images/thumbs/2-form-figures.png'
 image_alt: 'Vorticity of a hexagonal plaquette, a membrane of flipped spins bounded by a string, and three strings joined by a membrane'

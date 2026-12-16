@@ -11,6 +11,7 @@ venue: 'Physical Review Letters 136, 216601 (2026)'
 paperurl: 'https://journals.aps.org/prl/abstract/10.1103/ng8b-sdt4'
 #citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
 arxiv: '2508.11003'
+tags: [Generalized symmetries]
 image: '/images/non-inv-sym-breaking.png'
 thumbnail: '/images/thumbs/non-inv-sym-breaking.png'
 image_alt: 'local order parameter, entanglement spectrum, and string order parameter'

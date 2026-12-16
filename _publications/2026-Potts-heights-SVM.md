@@ -7,6 +7,7 @@ date: 2026-11-11
 venue: 'arXiv:2611.15845'
 paperurl: 'https://doi.org/10.48550/arXiv.2611.15845'
 arxiv: '2611.15845'
+tags: [Frustrated magnetism, Spin liquids, Higher-form]
 image: '/images/pinch-point-smearing.png'
 thumbnail: '/images/thumbs/pinch-point-smearing.png'
 image_alt: 'smearing of pinch points at zero temperature by height locking'
