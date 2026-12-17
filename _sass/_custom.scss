@@ -262,6 +262,50 @@ details.pub__summary {
   p { margin: 0.6em 0 0; }
 }
 
+/* Publications list: Summary and the links as one row of equal buttons. The links lie over the
+   empty part of the summary's first line, so the opened text can use the full width below. */
+.pub__actions {
+  --gap: 0.5rem;
+  --w: min(7rem, (100% - (var(--n) - 1) * var(--gap)) / var(--n));
+  display: grid;
+  margin-top: 0.5em;
+  font-size: $type-size-6;
+
+  > * { grid-area: 1 / 1; min-width: 0; }
+
+  .pub__summary { font-size: 1em; }
+
+  .pub__links {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: repeat(var(--n), var(--w));
+    justify-content: start;
+    align-self: start;
+    gap: var(--gap);
+    margin: 0;
+    font-size: 1em;
+    pointer-events: none;
+  }
+  .pub__summary + .pub__links::before { content: ""; }  /* keeps the first place free for Summary */
+
+  .pub__btn, .pub__summary summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4em;
+    box-sizing: border-box;
+    height: 2em;
+    margin: 0;
+    padding: 0;
+    font-size: 1em;
+    line-height: 1;
+    white-space: nowrap;
+    pointer-events: auto;
+  }
+  .pub__summary summary { width: var(--w); }
+  .pub__btn i, .pub__summary summary i { margin: 0; }
+}
+
 /* Topic tags: soft tinted pills, so they read differently from the outlined link buttons.
    Colors match the Research page where a tag has a section there; new tags are gray until added. */
 $pub-tag-colors: (

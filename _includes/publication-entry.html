@@ -14,12 +14,16 @@
     {% if post.authors %}<p class="pub__authors">{{ post.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
     <p class="pub__venue"><i>{{ post.venue }}</i>{% unless post.venue contains pub_year %} ({{ pub_year }}){% endunless %}</p>
     {% include publication-tags.html pub=post %}
-    {% include publication-links.html pub=post %}
+    {%- comment -%} one row of equal buttons: Summary, arXiv, Journal (then Slides, Code); --n is their number {%- endcomment -%}
+    {% assign n = 3 %}{% if post.slidesurl %}{% assign n = n | plus: 1 %}{% endif %}{% if post.codeurl %}{% assign n = n | plus: 1 %}{% endif %}
+    <div class="pub__actions" style="--n: {{ n }}">
     {% if post.content != "" %}
     <details class="pub__summary">
       <summary><i class="fas fa-chevron-right" aria-hidden="true"></i> Summary</summary>
       {{ post.content }}
     </details>
     {% endif %}
+    {% include publication-links.html pub=post %}
+    </div>
   </div>
 </article>

@@ -1,8 +1,8 @@
 {%- comment -%} Link buttons for a publication. Pass pub=post (list) or pub=page (paper page). {%- endcomment -%}
 {%- assign pub = include.pub -%}
 <p class="pub__links">
-  {%- if pub.paperurl and pub.category != 'preprints' %}<a class="pub__btn pub__btn--journal" href="{{ pub.paperurl | strip }}"><i class="fas fa-book-open" aria-hidden="true"></i> Journal</a>{% endif -%}
-  {%- if pub.arxiv %} <a class="pub__btn pub__btn--arxiv" href="https://arxiv.org/abs/{{ pub.arxiv }}"><i class="fas fa-file-alt" aria-hidden="true"></i> arXiv</a>{% endif -%}
+  {%- if pub.arxiv %}<a class="pub__btn pub__btn--arxiv" href="https://arxiv.org/abs/{{ pub.arxiv }}"><i class="fas fa-file-alt" aria-hidden="true"></i> arXiv</a>{% endif -%}
+  {%- if pub.paperurl and pub.category != 'preprints' %} <a class="pub__btn pub__btn--journal" href="{{ pub.paperurl | strip }}"><i class="fas fa-book-open" aria-hidden="true"></i> Journal</a>{% endif -%}
   {%- if pub.slidesurl %} <a class="pub__btn pub__btn--slides" href="{{ pub.slidesurl }}"><i class="fas fa-desktop" aria-hidden="true"></i> Slides</a>{% endif -%}
   {%- if pub.codeurl %} <a class="pub__btn pub__btn--code" href="{{ pub.codeurl }}"><i class="fab fa-github" aria-hidden="true"></i> Code</a>{% endif -%}
 </p>
