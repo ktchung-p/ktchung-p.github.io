@@ -129,8 +129,8 @@ I am interested in exploring the implications of generalized symmetries beyond g
 <section id="experimental-realizations" class="cv-section research-section research-section--expt" markdown="1">
 <details markdown="1">
 <summary>
-<h2 class="cv-h">{% include topic-icon.html topic="expt" %}Experimental realizations of exotic phases</h2>
-<span class="research-section__teaser">Where these phases could be found in magnetic materials and synthetic quantum platforms, and how to identify them.</span>
+<h2 class="cv-h">{% include topic-icon.html topic="expt" %}Magnetic materials and quantum platforms</h2>
+<span class="research-section__teaser">Where these phases could be found, and how to identify them in an experiment.</span>
 </summary>
 
 I am interested in where the phases I study could be realized, and in how they would be recognized in an experiment.
