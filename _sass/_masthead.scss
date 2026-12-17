@@ -1,58 +1,74 @@
 /* ==========================================================================
    MASTHEAD
+   Slate bar (the favicon's color) with a line in the five research-topic
+   colors along its lower edge, in the order of the home page tiles.
    ========================================================================== */
 
 .masthead {
   position: fixed;
-  background: white;
-  border-bottom: 1px solid $border-color;
-  height: $masthead-height;
   top: 0;
   width: 100%;
-
-  -webkit-animation: intro 0.3s both;
-          animation: intro 0.3s both;
-  -webkit-animation-delay: 0.15s;
-          animation-delay: 0.15s;
+  height: $masthead-height;
+  background: $masthead-background;
   z-index: 20;
 
-  &__inner-wrap {
-    @include container;
-    @include clearfix;
-    padding: 1em 1em 1em;
-    font-family: $sans-serif-narrow;
-
-    @include breakpoint($x-large) {
-      max-width: $x-large;
-    }
-
-    nav {
-      z-index: 10;
-    }
-
-    a {
-      text-decoration: none;
-    }
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 4px;
+    background: linear-gradient(to right,
+      #7a6a9a 20%, #2f6f9f 20% 40%, #c27c1e 40% 60%, #b5475d 60% 80%, #3f8a5a 80%);
   }
 }
 
-.masthead__menu {
+.masthead__inner-wrap {
+  @include container;
+  display: flex;
+  align-items: center;
+  height: $masthead-height - 4px;
+  padding: 0 1em;
+  font-family: $sans-serif-narrow;
+
+  @include breakpoint($x-large) {
+    max-width: $x-large;
+  }
+
+  a { text-decoration: none; }
 
   ul {
     margin: 0;
     padding: 0;
-    clear: both;
     list-style-type: none;
+  }
+}
+
+.masthead__brand {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 0.5em;
+  color: #fff;
+  font-size: 1.1em;
+  font-weight: 700;
+  white-space: nowrap;
+
+  @media (max-width: 360px) { font-size: 1em; }
+
+  &:hover, &:focus, &:visited { color: #fff; }
+
+  .topic-icon {
+    width: 2em;
+    height: 2em;
+    background: none;
+
+    svg { width: 100%; height: 100%; }
   }
 }
 
 .masthead__menu-item {
   display: block;
-  list-style-type: none;
   white-space: nowrap;
-
-  &--lg {
-    padding-right: 2em;
-    font-weight: 700;
-  }
 }

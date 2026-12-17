@@ -2,22 +2,27 @@
 
 <div class="masthead">
   <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
-          {% endfor %}
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
+    <a class="masthead__brand" href="{{ base_path }}/">{% include topic-icon.html topic="spin" %}<span>{{ site.title }}</span></a>
+    <nav id="site-nav" class="greedy-nav" aria-label="Main">
+      <button aria-label="Menu"><div class="navicon"></div></button>
+      <ul class="visible-links">
+        {% for link in site.data.navigation.main %}
+          {% if link.url contains 'http' %}
+            {% assign domain = '' %}
+          {% else %}
+            {% assign domain = base_path %}
+          {% endif %}
+          {%- comment -%} mark the current page, and the list page for a single paper or talk {%- endcomment -%}
+          {% assign current = false %}
+          {% if page.url == link.url %}
+            {% assign current = true %}
+          {% elsif link.url != '/' and page.url contains link.url %}
+            {% assign current = true %}
+          {% endif %}
+          <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}"{% if current %} class="is-current"{% if page.url == link.url %} aria-current="page"{% endif %}{% endif %}>{{ link.title }}</a></li>
+        {% endfor %}
+      </ul>
+      <ul class="hidden-links hidden"></ul>
+    </nav>
   </div>
 </div>
