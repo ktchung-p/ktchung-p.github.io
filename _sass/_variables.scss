@@ -105,7 +105,8 @@ $xing-color                 : #006567;
 $link-color                 : $info-color;
 $link-color-hover           : mix(#000, $link-color, 25%);
 $link-color-visited         : mix(#fff, $link-color, 25%);
-$masthead-background        : $dark-gray;
+$masthead-background        : #2a3a6e;
+$masthead-gradient          : linear-gradient(100deg, #35285f, #24477f 55%, #1b6078);
 $masthead-link-color        : mix(#fff, $masthead-background, 85%);
 $masthead-link-color-hover  : #fff;
 

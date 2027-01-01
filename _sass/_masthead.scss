@@ -1,7 +1,8 @@
 /* ==========================================================================
    MASTHEAD
-   Slate bar (the favicon's color) with a line in the five research-topic
-   colors along its lower edge, in the order of the home page tiles.
+   Violet-to-teal bar with a faint kagome lattice between the name and the
+   links, and a line in the five research-topic colors along its lower edge,
+   in the order of the home page tiles.
    ========================================================================== */
 
 .masthead {
@@ -9,8 +10,23 @@
   top: 0;
   width: 100%;
   height: $masthead-height;
-  background: $masthead-background;
+  background: $masthead-background $masthead-gradient;
   z-index: 20;
+
+  /* kagome lattice (one rectangular cell, repeated), faded out behind the text */
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 4px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='69.28' viewBox='0 0 40 69.28'%3E%3Cpath d='M0 0L40 69.28M40 0L0 69.28M0 17.32H40M0 51.96H40' stroke='%23fff' stroke-opacity='.5' fill='none'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='10' cy='17.32' r='2'/%3E%3Ccircle cx='30' cy='17.32' r='2'/%3E%3Ccircle cx='10' cy='51.96' r='2'/%3E%3Ccircle cx='30' cy='51.96' r='2'/%3E%3C/g%3E%3C/svg%3E") 50% 50%;
+    opacity: 0.3;
+    -webkit-mask-image: linear-gradient(to right, transparent 20%, #000 42%, transparent 66%);
+            mask-image: linear-gradient(to right, transparent 20%, #000 42%, transparent 66%);
+    pointer-events: none;
+
+    /* no free space between the name and the menu button */
+    @media (max-width: 600px) { display: none; }
+  }
 
   &::after {
     content: "";
@@ -26,6 +42,7 @@
 
 .masthead__inner-wrap {
   @include container;
+  position: relative; /* above the lattice */
   display: flex;
   align-items: center;
   height: $masthead-height - 4px;
